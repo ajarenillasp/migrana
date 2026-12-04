@@ -169,7 +169,9 @@ function postprocess(string $html): string {
     $html = preg_replace('/<\/table>/', '</table></div>', $html);
     // Distintivos de evidencia y veredictos
     $html = preg_replace_callback('/<strong>(Evidencia(?: global)?:\s*)([^<]+)<\/strong>/u', function ($m) {
-        return '<span class="badge badge-ev" title="Grado de evidencia (A sólida · B moderada · C limitada · D hipótesis)">' . h(trim(strip_tags($m[1]))) . ' <b>' . trim($m[2]) . '</b></span>';
+        $g = strtolower(substr(trim(strip_tags($m[2])), 0, 1));
+        $cls = in_array($g, ['a', 'b', 'c', 'd'], true) ? ' ev-' . $g : '';
+        return '<span class="badge badge-ev' . $cls . '" title="Grado de evidencia: A sólida, B moderada, C limitada, D hipótesis">' . h(trim(strip_tags($m[1]))) . ' ' . trim($m[2]) . '</span>';
     }, $html);
     $html = preg_replace_callback('/<strong>(CHISME[^<]*|Dudoso[^<]*|Constatado[^<]*|Prometedor[^<]*)<\/strong>/u', function ($m) {
         $t = $m[1];

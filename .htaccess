@@ -10,7 +10,7 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 # Direcciones limpias: /capitulo/41, /pagina/slug, /buscar, /asistente, /indice, /completo
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(capitulo/\d+|pagina/[a-z0-9-]+|buscar|asistente|indice|completo|sitemap\.xml)/?$ index.php?r=$1 [L,QSA]
+RewriteRule ^(capitulo/\d+|pagina/[a-z0-9-]+|ahora|buscar|asistente|indice|completo|sitemap\.xml)/?$ index.php?r=$1 [L,QSA]
 
 # Archivos internos: no accesibles desde la web
 RewriteRule ^(app|content|tools)(/|$) - [F,L]
