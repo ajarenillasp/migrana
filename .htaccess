@@ -1,0 +1,31 @@
+# Migraña · Guía de referencia
+Options -Indexes
+DirectoryIndex index.php
+
+# Reglas propias: no heredar las de la web principal (p. ej., WordPress).
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Direcciones limpias: /capitulo/41, /pagina/slug, /buscar, /asistente, /indice, /completo
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(capitulo/\d+|pagina/[a-z0-9-]+|buscar|asistente|indice|completo|sitemap\.xml)/?$ index.php?r=$1 [L,QSA]
+
+# Archivos internos: no accesibles desde la web
+RewriteRule ^(app|content|tools)(/|$) - [F,L]
+<FilesMatch "^(config\.php|config\.sample\.php|README\.md|.*\.(md|log|sh|py|json|bak|ini))$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  <FilesMatch "\.(webp|png|jpg|svg|css|js)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>
