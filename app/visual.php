@@ -35,7 +35,9 @@ function vx_head(string $slug): void {
 
 function page_visual_index(): void {
     layout_start('Infografías', 'La guía en imágenes: fases, mecanismo, desencadenantes, tratamientos, puntos de presión, complementos, dispositivos y diario.');
-    echo '<div class="page wide"><h1>La guía en imágenes</h1><p class="lead">Diez infografías que resumen lo esencial del libro. Cada una enlaza con los capítulos donde se explica a fondo.</p><div class="vx-grid">';
+    echo '<div class="page wide"><section class="vx-hero"><picture><source media="(max-width:700px)" srcset="' . h(url('img/visual-hero-movil.webp')) . '" type="image/webp"><source srcset="' . h(url('img/visual-hero.webp')) . '" type="image/webp">'
+        . '<img src="' . h(url('img/visual-hero.jpg')) . '" width="1493" height="640" alt="Ilustración: perfil de una cabeza con el cerebro coloreado; desde la parte posterior se expande el aura en zigzag, en tonos dorados, rojos y violetas, y una línea punteada recorre el nervio trigémino. Alrededor flotan iconos de frío, sueño, plantas, masaje, medicación, calendario, dispositivos, agua y semáforo."></picture>'
+        . '<div class="vx-hero-text"><h1>La guía en imágenes</h1><p class="lead">Diez infografías que resumen lo esencial del libro. Cada una enlaza con los capítulos donde se explica a fondo.</p></div></section><div class="vx-grid">';
     foreach (VISUALS as $slug => [$t, $d, $ic, $c]) {
         echo '<a class="vx-card" href="' . h(url('visual/' . $slug)) . '" style="--pc:' . $c . '"><span class="vx-ico">' . icon($ic, 28) . '</span><strong>' . h($t) . '</strong><span>' . h($d) . '</span></a>';
     }

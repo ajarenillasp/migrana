@@ -596,3 +596,18 @@ mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;pad
   .vx-curve{min-width:640px}
   .prev-t td:nth-child(5),.prev-t th:nth-child(5){min-width:200px}
 }
+
+/* Portada de la sección de infografías */
+.vx-hero{position:relative;margin:4px 0 26px;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
+.vx-hero img{display:block;width:100%;height:auto;filter:none}
+.vx-hero-text{position:absolute;left:0;top:0;bottom:0;width:42%;display:flex;flex-direction:column;justify-content:center;padding:0 0 0 clamp(20px,4vw,52px);color:#22303F}
+.vx-hero-text h1{font:400 clamp(1.8rem,3.6vw,3.1rem)/1.08 var(--serif);margin:0 0 12px}
+.vx-hero-text .lead{color:#3F4C5A;font-size:clamp(.92rem,1.3vw,1.1rem);margin:0}
+html[data-theme="penumbra"] .vx-hero img{filter:brightness(.8) contrast(.95)}
+@media (prefers-color-scheme:dark){html:not([data-theme="claro"]) .vx-hero img{filter:brightness(.8) contrast(.95)}}
+@media (max-width:700px){
+  .vx-hero{border:0;border-radius:0;overflow:visible}
+  .vx-hero img{border-radius:var(--r-lg);border:1px solid var(--line)}
+  .vx-hero-text{position:static;width:auto;padding:18px 2px 4px;color:var(--ink)}
+  .vx-hero-text .lead{color:var(--ink-2)}
+}
