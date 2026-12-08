@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-04 -->
+<!-- revisado: 2026-12-08 -->
 
 # El tratamiento preventivo
 
@@ -13,6 +13,10 @@ Las guías de la Sociedad Española de Neurología, la European Headache Federat
 - El paciente lo prefiere tras conocer los beneficios y riesgos.
 
 En 2025, una declaración de la IHS propuso un cambio de enfoque: pasar de una prevención «reactiva», que se inicia cuando la discapacidad está establecida, a una prevención más **precoz** —desde los 2-4 días de migraña al mes, en línea con la mayoría de las guías— con fármacos eficaces y bien tolerados, con el objetivo de prevenir no solo ataques sino la progresión de la enfermedad.
+
+::: {custom-style="Recuadro Clave"}
+**Novedad (septiembre de 2026). Nueva guía estadounidense de prevención.** La American Academy of Neurology y la American Headache Society publicaron en *Neurology* una guía que sustituye a la de 2012. Recomienda ofrecer prevención a partir de **4 días de migraña al mes** o con discapacidad importante. Sitúa los **anticuerpos anti-CGRP** y el **atogepant** entre las opciones con más confianza en su eficacia y mejor tolerancia, tanto en la migraña episódica como en la crónica, junto a clásicos como el propranolol (solo episódica) y el topiramato. La toxina botulínica se mantiene para la migraña crónica, valorando la respuesta a las 24 semanas. En mujeres que pueden quedarse embarazadas, insiste en evitar el topiramato y el valproato y en recordar que el topiramato a más de 200 mg/día reduce la eficacia de los anticonceptivos hormonales. Evidencia: **A-B**.
+:::
 
 ## Cómo se usa un preventivo
 
@@ -72,7 +76,7 @@ Son una opción oral para quienes prefieren no inyectarse y permiten suspender o
 ## Financiación en España
 
 ::: {custom-style="Recuadro Practico"}
-**En la práctica. Acceso en el Sistema Nacional de Salud (situación a finales de 2025-2026).** Los anticuerpos anti-CGRP y los gepantes preventivos (rimegepant, atogepant) están financiados para pacientes con **al menos 8 días de migraña al mes** y **fracaso de al menos tres preventivos previos** bien utilizados, con prescripción por neurología y dispensación hospitalaria. La SEN, la Asociación Española de Migraña y Cefalea (AEMICE) y la Fundación Española de Cefaleas han solicitado equiparar estos criterios a los de la Agencia Europea del Medicamento (a partir de 4 días al mes y sin fracasos previos obligatorios), petición que el Ministerio no había aceptado. Fuera de estos criterios, pueden prescribirse con receta privada a precio completo. Los criterios pueden variar; conviene consultar con la unidad de cefaleas de referencia.
+**En la práctica. Acceso en el Sistema Nacional de Salud (situación a finales de 2026).** Los anticuerpos anti-CGRP y los gepantes preventivos (rimegepant, atogepant) están financiados para pacientes con **al menos 8 días de migraña al mes** y **fracaso de al menos tres preventivos previos** bien utilizados, con prescripción por neurología y dispensación hospitalaria. La SEN, la Asociación Española de Migraña y Cefalea (AEMICE) y la Fundación Española de Cefaleas han solicitado equiparar estos criterios a los de la Agencia Europea del Medicamento (a partir de 4 días al mes y sin fracasos previos obligatorios), petición que el Ministerio no había aceptado a finales de 2026. Un estudio publicado en *Neurología* (octubre de 2026), con encuestas a neurólogos, farmacéuticos hospitalarios y pacientes, describe estas barreras de acceso en España. Fuera de estos criterios, pueden prescribirse con receta privada a precio completo. Los criterios pueden variar; conviene consultar con la unidad de cefaleas de referencia.
 :::
 
 ## Duración y retirada

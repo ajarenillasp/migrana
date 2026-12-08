@@ -43,6 +43,8 @@ function layout_start(string $title, string $desc = '', ?array $current = null, 
   <nav>
     <a href="<?= h(url('')) ?>"><?= icon('compass', 18) ?> Inicio</a>
     <a class="now-link" href="<?= h(url('ahora')) ?>"><?= icon('alert', 18) ?> Me duele ahora</a>
+    <a href="<?= h(url('visual')) ?>"><?= icon('eye', 18) ?> Infografías</a>
+    <a href="<?= h(url('visual/diario')) ?>"><?= icon('calendar', 18) ?> Mi diario</a>
     <?php
     $open = false;
     foreach (items() as $it) {
@@ -80,6 +82,7 @@ function layout_end(array $opts = []): void {
   <p>Una utilidad de <a href="<?= h($c['web_smasp']) ?>">SMASP</a>. Edición 2026. Sin cookies ni seguimiento.<?php if ($c['contacto']): ?> <a href="mailto:<?= h($c['contacto']) ?>">Contacto y sugerencias</a>.<?php endif; ?></p>
 </footer>
 <script src="<?= h(url('assets/app.js')) ?>?v=<?= @filemtime(dirname(__DIR__) . '/assets/app.js') ?: 1 ?>" defer></script>
+<?php if (!empty($opts['visual'])): ?><script src="<?= h(url('assets/visual.js')) ?>?v=<?= @filemtime(dirname(__DIR__) . '/assets/visual.js') ?: 1 ?>" defer></script><?php endif; ?>
 <?php if (!empty($opts['assistant'])): ?>
 <script>window.MIGRANA_API = <?= json_encode(url('asistente.php')) ?>;</script>
 <?php endif; ?>

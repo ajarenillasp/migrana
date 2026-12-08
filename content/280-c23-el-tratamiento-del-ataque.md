@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-04 -->
+<!-- revisado: 2026-12-08 -->
 
 # El tratamiento del ataque
 
@@ -58,7 +58,7 @@ Los **gepantes** son antagonistas orales de pequeño tamaño del receptor del CG
 | Gepante | Uso | Dosis | Situación en Europa y España |
 |---|---|---|---|
 | Rimegepant | Agudo y preventivo | 75 mg bucodispersable (máx. 75 mg/24 h); preventivo, 75 mg cada 48 h | Autorizado en la UE (Vydura). En España, financiado solo para prevención con criterios restrictivos y dispensación hospitalaria |
-| Atogepant | Preventivo y, desde 2026, agudo | 60 mg/día (preventivo) | Autorizado en la UE (Aquipta) para prevención (2023) y para el ataque (junio de 2026) |
+| Atogepant | Preventivo y, desde 2026, agudo | 60 mg/día (preventivo) | Autorizado en la UE (Aquipta) para prevención (2023) y para el ataque (junio de 2026); la AEMPS publicó su informe de posicionamiento para el ataque el 10 de noviembre de 2026 |
 | Ubrogepant | Agudo | 50-100 mg | Autorizado en EE. UU.; no autorizado en la UE a finales de 2025 |
 | Zavegepant | Agudo | 10 mg nasal | Autorizado en EE. UU. |
 

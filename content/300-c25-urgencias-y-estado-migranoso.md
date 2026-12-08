@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-04 -->
+<!-- revisado: 2026-12-08 -->
 
 # Urgencias y estado migrañoso
 
@@ -12,14 +12,15 @@
 
 ## Qué se hace en el hospital
 
-El protocolo varía entre hospitales. Las opciones con mejor evidencia son:
+El protocolo varía entre hospitales. La guía de la American Headache Society para urgencias, actualizada a finales de 2025 tras casi diez años, da la máxima recomendación («debe ofrecerse», nivel A) a dos tratamientos: la **proclorperazina intravenosa** y el **bloqueo del nervio occipital mayor**. En sentido contrario, desaconseja con el mismo nivel la **hidromorfona** intravenosa, un opioide, para el dolor de la migraña. Las opciones con mejor evidencia son:
 
 - **Antieméticos antidopaminérgicos por vía intravenosa** (metoclopramida 10 mg, proclorperazina o clorpromazina): alivian la náusea y el dolor.
 - **AINE intravenosos** (ketorolaco, dexketoprofeno).
 - **Sumatriptán subcutáneo 6 mg**, si no se ha usado ya un triptán ni hay contraindicaciones.
 - **Dexametasona** 10 mg intravenosa: no alivia mucho el dolor inmediato, pero **reduce la recurrencia** en los días siguientes (metaanálisis de Colman y cols., *BMJ* 2008).
 - **Sulfato de magnesio** intravenoso: resultados contradictorios; puede ser útil en la migraña con aura.
-- **Bloqueo anestésico del nervio occipital mayor**: sencillo y con evidencia creciente en urgencias y en el estado migrañoso.
+- **Bloqueo anestésico del nervio occipital mayor**: una inyección de anestésico local en la nuca; sencillo, seguro y con recomendación de nivel A en urgencias desde 2025.
+- **Opioides** (morfina, hidromorfona, tramadol): **no se recomiendan**. Alivian menos, favorecen las recaídas y la cronificación, y hacen más probable volver a urgencias.
 - **Valproato intravenoso**: opción en casos refractarios, aunque en un ensayo comparativo fue menos eficaz que la metoclopramida (Friedman 2014).
 - **Fluidos intravenosos** si hay deshidratación.
 

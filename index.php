@@ -3,6 +3,7 @@
 declare(strict_types=1);
 require __DIR__ . '/app/lib.php';
 require __DIR__ . '/app/layout.php';
+require __DIR__ . '/app/visual.php';
 
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: strict-origin-when-cross-origin');
@@ -12,6 +13,8 @@ if ($route === '' && isset($_GET['c'])) $route = 'capitulo/' . (int)$_GET['c'];
 
 if ($route === '') { page_home(); exit; }
 if (preg_match('#^capitulo/(\d+)$#', $route, $m)) { ($it = find_cap((int)$m[1])) ? page_item($it) : page_404(); exit; }
+if ($route === 'visual') { page_visual_index(); exit; }
+if (preg_match('#^visual/([a-z]+)$#', $route, $m)) { page_visual($m[1]); exit; }
 if (preg_match('#^pagina/([a-z0-9-]+)$#', $route, $m)) { ($it = find_slug($m[1])) ? page_item($it) : page_404(); exit; }
 match ($route) {
     'ahora' => page_now(),
@@ -65,6 +68,16 @@ function page_home(): void {
         </div>
       </div>
       <?= aura_svg() ?>
+    </section>
+
+    <section class="band">
+      <h2>La guía en imágenes</h2>
+      <p class="intro">Diez infografías interactivas con lo esencial del libro, y un diario para llevar la cuenta de tus días.</p>
+      <div class="vx-grid">
+        <?php foreach (VISUALS as $slug => [$t, $d, $ic, $c]): ?>
+          <a class="vx-card" href="<?= h(url('visual/' . $slug)) ?>" style="--pc:<?= $c ?>"><span class="vx-ico"><?= icon($ic, 26) ?></span><strong><?= h($t) ?></strong><span><?= h($d) ?></span></a>
+        <?php endforeach; ?>
+      </div>
     </section>
 
     <section class="band">
@@ -225,6 +238,9 @@ function page_item(array $it): void {
               <?php foreach ($r['toc'] as $t): ?><li><a href="#<?= h($t['id']) ?>"><?= h($t['text']) ?></a></li><?php endforeach; ?>
             </ol></details>
           <?php endif; ?>
+          <?php if ($it['kind'] === 'cap' && ($vis = visual_for_chapter((int)$it['num']))): ?>
+            <div class="vx-links"><?php foreach ($vis as $slug => [$t, $d, $ic, $c]): ?><a href="<?= h(url('visual/' . $slug)) ?>" style="--pc:<?= $c ?>"><span class="vx-ico"><?= icon($ic, 22) ?></span><span><small>Infografía</small><strong><?= h($t) ?></strong></span></a><?php endforeach; ?></div>
+          <?php endif; ?>
           <div class="prose"><?= $r['html'] ?></div>
           <?php prev_next($it); ?>
         </article>
@@ -355,7 +371,7 @@ function page_sitemap(): void {
     header('Content-Type: application/xml; charset=utf-8');
     $host = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' ? 'https' : 'http') . '://' . ($_SERVER['HTTP_HOST'] ?? 'localhost');
     echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
-    foreach (['', 'ahora', 'indice'] as $p) echo '<url><loc>' . h($host . url($p)) . '</loc></url>';
+    foreach (array_merge(['', 'ahora', 'indice', 'visual'], array_map(fn($k) => 'visual/' . $k, array_keys(VISUALS))) as $p) echo '<url><loc>' . h($host . url($p)) . '</loc></url>';
     foreach (items() as $it) echo '<url><loc>' . h($host . item_url($it)) . '</loc>' . ($it['rev'] ? '<lastmod>' . h($it['rev']) . '</lastmod>' : '') . '</url>';
     echo '</urlset>';
 }
