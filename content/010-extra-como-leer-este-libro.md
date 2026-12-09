@@ -2,11 +2,11 @@
 title: "MIGRAÑA"
 subtitle: "Del gen a la sinapsis, del síntoma al tratamiento. Guía de referencia 2026"
 lang: es-ES
-date: "Neurobiología · Transmisión celular · Genética · Diagnóstico · Tratamientos · Vida diaria — Edición revisada y ampliada, noviembre de 2026"
+date: "Neurobiología · Transmisión celular · Genética · Diagnóstico · Tratamientos · Vida diaria — Edición revisada y ampliada, diciembre de 2026"
 toc-title: "Índice"
 ---
 
-<!-- revisado: 2026-12-04 -->
+<!-- revisado: 2026-12-09 -->
 
 # Cómo leer este libro {.unnumbered}
 

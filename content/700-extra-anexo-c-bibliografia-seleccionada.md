@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-04 -->
+<!-- revisado: 2026-12-09 -->
 
 # Anexo C. Bibliografía seleccionada {.unnumbered}
 
@@ -115,6 +115,15 @@
 89. Gomes AO, Martimbianco ALC, Brugnera Junior A, et al. Photobiomodulation for the treatment of primary headache: systematic review of randomized clinical trials. *Life (Basel)* 2022;12:98.
 90. Daith piercing in a case of chronic migraine: a possible vagal modulation. *Front Neurol* 2017;8:624 (caso clínico; los autores concluyen que no puede recomendarse por falta de evidencia).
 91. Low-level 810 nm laser acupuncture as an add-on treatment for chronic migraine: a pilot single-blind randomized controlled trial. 2024 (PMC11351446).
+
+## Guías y documentos de 2025-2026 incorporados en diciembre de 2026 {.unnumbered}
+
+92. American Academy of Neurology y American Headache Society. Pharmacologic treatment for migraine prevention in adults: practice guideline recommendations. Report of the AAN Guidelines Subcommittee and the American Headache Society. *Neurology* 2026 (septiembre). doi:10.1212/WNL.0000000000214881.
+93. Robblee J, et al. 2025 guideline update to acute treatment of migraine for adults in the emergency department: the American Headache Society evidence assessment of parenteral pharmacotherapies. *Headache* 2025.
+94. Agencia Española de Medicamentos y Productos Sanitarios. Informe de posicionamiento terapéutico de atogepant (Aquipta®) para el tratamiento agudo de la migraña con o sin aura en adultos. IPT-491/V1, 10 de noviembre de 2026.
+95. European Medicines Agency, CHMP. Summary of opinion (post-authorisation): Aquipta (atogepant). 23 de abril de 2026.
+96. H. Lundbeck A/S. Lundbeck advances PACAP-targeting bocunebart into phase 3 with ESTABLISH trials in chronic migraine. Nota de prensa, 3 de diciembre de 2026. Ensayos NCT07960238 (ESTABLISH 1) y NCT07963605 (ESTABLISH 2).
+97. U.S. Food and Drug Administration. Clinical review, sBLA 761089-S31: fremanezumab en migraña episódica pediátrica (6-17 años, ≥45 kg). Agosto de 2025.
 
 ## Para pacientes {.unnumbered}
 

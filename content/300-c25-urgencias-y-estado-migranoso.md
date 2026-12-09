@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-08 -->
+<!-- revisado: 2026-12-09 -->
 
 # Urgencias y estado migrañoso
 
@@ -12,7 +12,7 @@
 
 ## Qué se hace en el hospital
 
-El protocolo varía entre hospitales. La guía de la American Headache Society para urgencias, actualizada a finales de 2025 tras casi diez años, da la máxima recomendación («debe ofrecerse», nivel A) a dos tratamientos: la **proclorperazina intravenosa** y el **bloqueo del nervio occipital mayor**. En sentido contrario, desaconseja con el mismo nivel la **hidromorfona** intravenosa, un opioide, para el dolor de la migraña. Las opciones con mejor evidencia son:
+El protocolo varía entre hospitales. La guía de la American Headache Society para urgencias, actualizada a finales de 2025 tras casi diez años, da la máxima recomendación («debe ofrecerse», nivel A) a dos tratamientos: la **proclorperazina intravenosa** y el **bloqueo del nervio occipital mayor**. En sentido contrario, desaconseja con el mismo nivel la **hidromorfona** intravenosa, un opioide, para el dolor de la migraña. El dexketoprofeno y el ketorolaco intravenosos suben al nivel B. Las opciones con mejor evidencia son:
 
 - **Antieméticos antidopaminérgicos por vía intravenosa** (metoclopramida 10 mg, proclorperazina o clorpromazina): alivian la náusea y el dolor.
 - **AINE intravenosos** (ketorolaco, dexketoprofeno).

@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-04 -->
+<!-- revisado: 2026-12-09 -->
 
 # ¿Qué es la migraña? Desmontando el mito
 
@@ -20,7 +20,9 @@ Según el estudio Global Burden of Disease (GBD) 2021, alrededor de **1.100-1.20
 |---|---|---|
 | Personas con migraña en el mundo | 1.100-1.200 millones (≈14-15 %) | GBD 2021 |
 | Prevalencia anual en mujeres / hombres (países occidentales) | 17-18 % / 6-8 % | AMPP (EE. UU.), Eurolight |
-| Lugar entre causas de años vividos con discapacidad | 2.º en el mundo | GBD 2019-2021 |
+| Prevalencia en España | ≈13 % (18 % de las mujeres, 8 % de los hombres) | AEMPS, informe de posicionamiento 2026 |
+| Personas con migraña en España | más de 5 millones; unos 1,5 millones con migraña crónica | SEN |
+| Lugar entre causas de años vividos con discapacidad | 2.º en el mundo; 1.º en mujeres menores de 50 años | GBD 2019 (Steiner 2020) |
 | Migraña crónica (≥15 días de cefalea al mes) | 1,4-2,2 % de la población | Natoli 2010 |
 | Paso de episódica a crónica | ≈2,5-3 % de los pacientes cada año | Bigal y Lipton, AMPP |
 | Coste de la migraña en Europa | ≈111.000 millones de euros/año (estimación 2010) | Linde, Eurolight 2012 |

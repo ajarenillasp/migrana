@@ -4,6 +4,7 @@ declare(strict_types=1);
 require __DIR__ . '/app/lib.php';
 require __DIR__ . '/app/layout.php';
 require __DIR__ . '/app/visual.php';
+require __DIR__ . '/app/aportes.php';
 
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: strict-origin-when-cross-origin');
@@ -18,6 +19,8 @@ if (preg_match('#^visual/([a-z]+)$#', $route, $m)) { page_visual($m[1]); exit; }
 if (preg_match('#^pagina/([a-z0-9-]+)$#', $route, $m)) { ($it = find_slug($m[1])) ? page_item($it) : page_404(); exit; }
 match ($route) {
     'ahora' => page_now(),
+    'aportar' => ap_submit(),
+    'admin' => page_admin(),
     'indice' => page_index(),
     'buscar' => page_search((string)($_GET['q'] ?? '')),
     'asistente' => page_assistant(),
@@ -242,6 +245,10 @@ function page_item(array $it): void {
             <div class="vx-links"><?php foreach ($vis as $slug => [$t, $d, $ic, $c]): ?><a href="<?= h(url('visual/' . $slug)) ?>" style="--pc:<?= $c ?>"><span class="vx-ico"><?= icon($ic, 22) ?></span><span><small>Infografía</small><strong><?= h($t) ?></strong></span></a><?php endforeach; ?></div>
           <?php endif; ?>
           <div class="prose"><?= $r['html'] ?></div>
+          <?php if ($it['kind'] !== 'parte'): $cita = 'SMASP. Migraña: guía de referencia 2026. ' . ($it['kind'] === 'cap' ? 'Capítulo ' . $it['num'] . '. ' : '') . $it['title'] . '.' . ($it['rev'] ? ' Revisado el ' . fecha_es($it['rev']) . '.' : '') . ' https://migrana.smasp.org' . item_url($it); ?>
+            <details class="cite"><summary><?= icon('book', 16) ?> Cómo citar esta página</summary><p><?= h($cita) ?></p></details>
+          <?php endif; ?>
+          <?php ap_render($it['kind'] === 'cap' ? 'c' . $it['num'] : 'p-' . $it['slug']); ?>
           <?php prev_next($it); ?>
         </article>
         <?php if (count($r['toc']) > 2): ?>

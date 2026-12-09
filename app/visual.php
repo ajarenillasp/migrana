@@ -52,6 +52,7 @@ function page_visual(string $slug): void {
     vx_head($slug);
     ('vx_' . $slug)();
     echo vx_sources(VISUALS[$slug][4]);
+    ap_render('v-' . $slug);
     echo '</div>';
     layout_end(['visual' => $slug]);
 }
@@ -182,7 +183,7 @@ function vx_tratamiento(): void {
         ['Ataque leve o moderado', '#3C8D5A', 'var(--tint-green)', 'AINE o paracetamol', ['Ibuprofeno 400-600 mg', 'Naproxeno 550 mg', 'Dexketoprofeno 25 mg', 'Aspirina 1.000 mg', 'Con náuseas: metoclopramida o domperidona']],
         ['Moderado o intenso', '#C98A1E', 'var(--tint-amber)', 'Triptán, solo o con AINE', ['Sumatriptán, rizatriptán, zolmitriptán, eletriptán, almotriptán…', 'Nasal o subcutáneo si hay vómitos', 'Si uno no funciona en 3 ataques, probar otro']],
         ['Si los triptanes fallan o están contraindicados', '#7B5EA7', 'var(--tint-violet)', 'Gepantes o ditanes', ['Rimegepant, atogepant (UE)', 'Útiles con riesgo vascular', 'Lasmiditán: eficaz pero da mareo; no conducir en 8 h']],
-        ['Urgencias', '#C4553D', 'var(--tint-red)', 'Tratamiento intravenoso', ['Proclorperazina IV (nivel A)', 'Bloqueo del nervio occipital (nivel A)', 'Dexametasona: menos recaídas', 'Opioides: no']],
+        ['Urgencias', '#C4553D', 'var(--tint-red)', 'Tratamiento intravenoso', ['Proclorperazina IV (nivel A)', 'Bloqueo del nervio occipital (nivel A)', 'Dexketoprofeno o ketorolaco IV (nivel B)', 'Dexametasona: menos recaídas', 'Opioides: no (hidromorfona, nivel A en contra)']],
     ];
     foreach ($L as $i => [$t, $c, $tt, $what, $li]) {
         echo '<div class="rung" style="--tc:' . $c . ';--tt:' . $tt . ';--i:' . $i . '"><small>' . h($t) . '</small><strong>' . h($what) . '</strong><ul>';
@@ -193,24 +194,24 @@ function vx_tratamiento(): void {
     echo '<div class="limits"><div style="--tc:#C98A1E"><b>10</b><span>días al mes, como máximo, con triptanes, ergóticos o combinados</span></div><div style="--tc:#C4553D"><b>15</b><span>días al mes, como máximo, con analgésicos simples o AINE</span></div><div style="--tc:#2F7F86"><b>2 h</b><span>es el momento de valorar si el tratamiento ha funcionado</span></div></div>';
 
     echo '<h2 class="vx-h2">Para prevenir: los preventivos comparados</h2>';
-    echo '<p class="lead small">Confianza en la eficacia según la guía AAN/AHS de 2026 (<span class="cf cf2"></span> alta, <span class="cf cf1"></span> menor, — sin datos suficientes) y, para los usados sobre todo en Europa, según las guías europeas.</p>';
+    echo '<p class="lead small"><span class="cf cf2"></span> recomendado · — no recomendado o sin datos. La columna «Respaldo» indica de dónde sale la recomendación: la guía estadounidense AAN/AHS de 2026 o las guías europeas, que siguen los neurólogos en España.</p>';
     $P = [
-        ['Anticuerpos anti-CGRP', 'Erenumab, fremanezumab, galcanezumab, eptinezumab', 'Inyección mensual o trimestral', 'syringe', 2, 2, 'Bien tolerados. En España, financiados con 8 o más días al mes y 3 fracasos previos.'],
-        ['Atogepant', 'Gepante oral', 'Pastilla diaria', 'pill', 2, 2, 'Bien tolerado: náuseas y estreñimiento. Mismos criterios de financiación.'],
-        ['Rimegepant', 'Gepante oral', 'Cada 48 horas', 'pill', 1, 0, 'Sirve también para el ataque.'],
-        ['Toxina botulínica', 'OnabotulinumtoxinA', '31-39 inyecciones cada 12 semanas', 'syringe', 0, 2, 'Solo migraña crónica. Valorar a las 24 semanas.'],
-        ['Topiramato', 'Antiepiléptico', 'Pastilla diaria', 'pill', 2, 2, 'Hormigueos, lentitud mental, pérdida de peso. Evitar en el embarazo.'],
-        ['Propranolol', 'Betabloqueante', 'Pastilla diaria', 'pill', 2, 0, 'Cansancio, frío en las manos. No con asma.'],
-        ['Valproato', 'Antiepiléptico', 'Pastilla diaria', 'pill', 2, 2, 'Evitar en mujeres que pueden quedarse embarazadas.'],
-        ['Amitriptilina', 'Antidepresivo a dosis bajas', 'Pastilla nocturna', 'pill', 1, 0, 'Útil si además hay insomnio o fibromialgia. Sueño, boca seca.'],
-        ['Flunarizina', 'Antagonista del calcio', 'Pastilla nocturna', 'pill', 2, 0, 'Muy usada en España (guías europeas). Sueño, peso; limitar la duración.'],
-        ['Candesartán', 'Antihipertensivo', 'Pastilla diaria', 'pill', 1, 0, 'Útil si hay hipertensión. Contraindicado en el embarazo.'],
+        ['Anticuerpos anti-CGRP', 'Erenumab, fremanezumab, galcanezumab, eptinezumab', 'Inyección mensual o trimestral', 'drop', 1, 1, 'AAN/AHS 2026 y europeas', 'Bien tolerados. En España, financiados con 8 o más días al mes y 3 fracasos previos.'],
+        ['Atogepant', 'Gepante oral', 'Pastilla diaria', 'pill', 1, 1, 'AAN/AHS 2026 y europeas', 'Náuseas y estreñimiento. Mismos criterios de financiación.'],
+        ['Toxina botulínica', 'OnabotulinumtoxinA', '31-39 inyecciones cada 12 semanas', 'drop', 0, 1, 'AAN/AHS 2026 y europeas', 'Solo migraña crónica. Valorar a las 24 semanas.'],
+        ['Topiramato', 'Antiepiléptico', 'Pastilla diaria', 'pill', 1, 1, 'AAN/AHS 2026 y europeas', 'Hormigueos, lentitud mental, pérdida de peso. Evitar si puede haber embarazo.'],
+        ['Propranolol', 'Betabloqueante', 'Pastilla diaria', 'pill', 1, 0, 'AAN/AHS 2026 y europeas', 'Cansancio, frío en las manos. No con asma.'],
+        ['Valproato', 'Antiepiléptico', 'Pastilla diaria', 'pill', 1, 1, 'AAN/AHS 2026 y europeas', 'Evitar en mujeres que pueden quedarse embarazadas.'],
+        ['Amitriptilina', 'Antidepresivo a dosis bajas', 'Pastilla nocturna', 'pill', 1, 0, 'Guías europeas', 'Útil si además hay insomnio, dolor cervical o fibromialgia. Sueño, boca seca.'],
+        ['Flunarizina', 'Antagonista del calcio', 'Pastilla nocturna', 'pill', 1, 0, 'Guías europeas', 'Muy usada en España. Sueño, aumento de peso; limitar la duración.'],
+        ['Candesartán', 'Antihipertensivo', 'Pastilla diaria', 'pill', 1, 0, 'Guías europeas', 'Útil si hay hipertensión. Contraindicado en el embarazo.'],
+        ['Rimegepant', 'Gepante oral', 'Cada 48 horas', 'pill', 1, 0, 'Aprobado en la UE (2022)', 'Sirve también para el ataque. No figura en la guía AAN/AHS.'],
     ];
-    $dot = fn(int $v) => ['<span class="cf cf0" title="Sin datos suficientes">—</span>', '<span class="cf cf1" title="Confianza menor"></span>', '<span class="cf cf2" title="Confianza alta"></span>'][$v];
-    echo '<div class="table-wrap"><table class="prev-t"><thead><tr><th>Tratamiento</th><th>Cómo se toma</th><th>Episódica</th><th>Crónica</th><th>A tener en cuenta</th></tr></thead><tbody>';
-    foreach ($P as [$n, $k, $how, $ic, $e, $c, $note]) echo '<tr><td><strong>' . h($n) . '</strong><small>' . h($k) . '</small></td><td>' . icon($ic === 'syringe' ? 'drop' : 'pill', 16) . ' ' . h($how) . '</td><td class="c">' . $dot($e) . '</td><td class="c">' . $dot($c) . '</td><td>' . h($note) . '</td></tr>';
+    $dot = fn(int $v) => $v ? '<span class="cf cf2" title="Recomendado"></span>' : '<span class="cf cf0">—</span>';
+    echo '<div class="table-wrap"><table class="prev-t"><thead><tr><th>Tratamiento</th><th>Cómo se toma</th><th>Episódica</th><th>Crónica</th><th>Respaldo</th><th>A tener en cuenta</th></tr></thead><tbody>';
+    foreach ($P as [$n, $k, $how, $ic, $e, $c, $src, $note]) echo '<tr><td><strong>' . h($n) . '</strong><small>' . h($k) . '</small></td><td>' . icon($ic, 16) . ' ' . h($how) . '</td><td class="c">' . $dot($e) . '</td><td class="c">' . $dot($c) . '</td><td><small>' . h($src) . '</small></td><td>' . h($note) . '</td></tr>';
     echo '</tbody></table></div>';
-    echo '<div class="box box-clave"><p><strong>Cuándo plantear un preventivo.</strong> A partir de 4 días de migraña al mes, o antes si los ataques son muy incapacitantes, si el tratamiento del ataque no funciona o si se usa demasiados días. Se valora la respuesta a los 2-3 meses; se considera buena si reduce los días de migraña a la mitad.</p></div>';
+    echo '<div class="box box-clave"><p><strong>Cuándo plantear un preventivo.</strong> A partir de 4 días de migraña al mes, o antes si los ataques son muy incapacitantes, si el tratamiento del ataque no funciona o si se usa demasiados días. Se valora la respuesta tras 8-12 semanas a dosis adecuada (24 semanas con la toxina botulínica); se considera buena si reduce los días de migraña a la mitad, o en un 30 % en la migraña crónica.</p></div>';
 }
 
 // ---------------------------------------------------------------- 5. Acupresión
@@ -313,7 +314,7 @@ function vx_alarma(): void {
 // ---------------------------------------------------------------- 9. Cifras
 function vx_cifras(): void {
     echo '<div class="stats">';
-    $S = [['1.100-1.200', 'millones de personas con migraña en el mundo (14-15 %)', 'GBD 2021', '#3E6FA8'], ['2.ª', 'causa mundial de años vividos con discapacidad', 'GBD 2019-2021', '#7B5EA7'], ['13 %', 'de la población española tiene migraña: 18 % de las mujeres y 8 % de los hombres', 'AEMPS 2026', '#C4553D'], ['+5', 'millones de personas en España; más de 1,5 millones en su forma crónica', 'SEN', '#2F7F86'], ['1.ª', 'causa de discapacidad en adultos menores de 50 años en España', 'SEN', '#C98A1E'], ['111.000', 'millones de euros al año cuesta en Europa (estimación de 2010)', 'Eurolight', '#5F6B7A']];
+    $S = [['1.100-1.200', 'millones de personas con migraña en el mundo (14-15 %)', 'GBD 2021', '#3E6FA8'], ['2.ª', 'causa mundial de años vividos con discapacidad, y 1.ª en mujeres menores de 50 años', 'GBD 2019', '#7B5EA7'], ['13 %', 'de la población española tiene migraña: 18 % de las mujeres y 8 % de los hombres', 'AEMPS 2026', '#C4553D'], ['+5', 'millones de personas en España; más de 1,5 millones en su forma crónica', 'SEN', '#2F7F86'], ['1.ª', 'causa de discapacidad en adultos menores de 50 años en España', 'SEN', '#C98A1E'], ['111.000', 'millones de euros al año cuesta en Europa (estimación de 2010)', 'Eurolight', '#5F6B7A']];
     foreach ($S as [$n, $t, $src, $c]) echo '<div class="stat" style="--tc:' . $c . '"><b>' . h($n) . '</b><span>' . h($t) . '</span><small>' . h($src) . '</small></div>';
     echo '</div>';
     // Gráfico de personas: 100 iconos, 13 coloreados
@@ -326,6 +327,11 @@ function vx_cifras(): void {
 // ---------------------------------------------------------------- 10. Diario
 function vx_diario(): void {
     ?>
+    <div class="privacy">
+      <span class="vx-ico" style="--pc:#3C8D5A"><?= icon('shield', 28) ?></span>
+      <div><strong>Tu diario es solo tuyo.</strong> Se guarda únicamente en este navegador, en este dispositivo. No se envía a ningún servidor, no lo ve nadie de la guía y no se comparte con otros usuarios ni con el asistente. Funciona incluso sin conexión.
+      <ul><li>Si usas un ordenador compartido, otra persona que abra este navegador podría verlo: usa «Borrar todo» al terminar o una ventana privada.</li><li>No pasa de un dispositivo a otro: usa «Guardar copia» y «Cargar copia» para llevarlo al móvil o al ordenador.</li><li>Si borras los datos del navegador, se pierde: guarda una copia de vez en cuando.</li></ul></div>
+    </div>
     <div id="diary" class="diary">
       <div class="dy-bar">
         <button type="button" class="btn" data-mv="-1" aria-label="Mes anterior">‹</button>
@@ -354,8 +360,14 @@ function vx_diario(): void {
         <label>Notas (sueño, posibles desencadenantes, cómo funcionó el tratamiento)<textarea name="note" rows="2" maxlength="300"></textarea></label>
         <div class="dy-actions"><button class="btn btn-ai" type="submit">Guardar</button><button class="btn" type="button" id="dy-clear">Borrar día</button><button class="btn" type="button" id="dy-close">Cerrar</button></div>
       </form>
-      <div class="dy-tools"><button class="btn" type="button" id="dy-csv"><?= icon('download', 18) ?> Descargar en CSV</button><button class="btn" type="button" onclick="window.print()"><?= icon('print', 18) ?> Imprimir para el médico</button></div>
-      <p class="muted small">Los datos se guardan solo en este navegador y en este dispositivo: no se envían a ningún servidor. Si borras los datos del navegador, se pierden; descarga el CSV de vez en cuando.</p>
+      <div class="dy-tools">
+        <button class="btn" type="button" onclick="window.print()"><?= icon('print', 18) ?> Imprimir para el médico</button>
+        <button class="btn" type="button" id="dy-csv"><?= icon('download', 18) ?> Descargar en hoja de cálculo (CSV)</button>
+        <button class="btn" type="button" id="dy-bak"><?= icon('download', 18) ?> Guardar copia</button>
+        <label class="btn" for="dy-load"><?= icon('book', 18) ?> Cargar copia</label><input type="file" id="dy-load" accept=".json,application/json" hidden>
+        <button class="btn btn-pain" type="button" id="dy-wipe"><?= icon('alert', 18) ?> Borrar todo</button>
+      </div>
+      <p id="dy-msg" class="muted small" role="status"></p>
     </div>
     <?php
 }

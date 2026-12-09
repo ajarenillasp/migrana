@@ -141,5 +141,39 @@
     var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'diario-migrana.csv'; a.click();
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
   });
+  var msg = document.getElementById('dy-msg');
+  function say(t) { if (msg) msg.textContent = t; }
+  document.getElementById('dy-bak').addEventListener('click', function () {
+    var blob = new Blob([JSON.stringify({ app: 'migrana-diario', v: 1, datos: data }, null, 1)], { type: 'application/json' });
+    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'diario-migrana-copia.json'; a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    say('Copia guardada en tu dispositivo.');
+  });
+  document.getElementById('dy-load').addEventListener('change', function (ev) {
+    var f = ev.target.files[0]; if (!f) return;
+    var r = new FileReader();
+    r.onload = function () {
+      try {
+        var j = JSON.parse(r.result);
+        if (!j || j.app !== 'migrana-diario' || typeof j.datos !== 'object') throw new Error('formato');
+        var n = 0;
+        Object.keys(j.datos).forEach(function (k) {
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(k)) return;
+          var e = j.datos[k] || {};
+          data[k] = { p: Math.max(0, Math.min(3, parseInt(e.p, 10) || 0)), mig: !!e.mig, an: !!e.an, tr: !!e.tr, reg: !!e.reg, note: String(e.note || '').slice(0, 300) };
+          n++;
+        });
+        store(KEY, data); render(); say('Copia cargada: ' + n + ' días.');
+      } catch (e) { say('Ese archivo no es una copia válida del diario.'); }
+      ev.target.value = '';
+    };
+    r.readAsText(f);
+  });
+  document.getElementById('dy-wipe').addEventListener('click', function () {
+    if (!confirm('¿Borrar todo el diario de este navegador? No se puede deshacer. Si quieres conservarlo, guarda antes una copia.')) return;
+    data = {};
+    try { localStorage.removeItem(KEY); localStorage.removeItem('migrana-trg'); } catch (e) {}
+    form.hidden = true; render(); say('Diario borrado de este navegador.');
+  });
   render();
 })();
