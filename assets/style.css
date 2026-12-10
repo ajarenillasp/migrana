@@ -659,3 +659,7 @@ html[data-theme="penumbra"] .vx-hero img{filter:brightness(.8) contrast(.95)}
 .privacy ul{margin:8px 0 0;padding-left:18px;font-size:.9rem;line-height:1.5}
 label.btn{cursor:pointer}
 @media print{.privacy{display:none}}
+.sister{display:flex;gap:18px;align-items:flex-start;margin:30px 0;padding:22px;border-radius:var(--r-lg);background:var(--paper);border:1px solid var(--line);border-left:6px solid #1F3A5F}
+.sister h2{font:400 1.5rem var(--serif);margin:0 0 6px}
+.sister p{margin:0 0 12px;line-height:1.6}
+@media (max-width:600px){.sister{flex-direction:column}}

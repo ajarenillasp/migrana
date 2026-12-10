@@ -162,6 +162,13 @@ function page_home(): void {
       </div>
     </section>
 
+    <section class="sister">
+      <span class="vx-ico" style="--pc:#1F3A5F"><?= icon('brain', 30) ?></span>
+      <div><h2>Guía hermana: el cerebro</h2>
+      <p>¿Cómo convierte el ojo la luz en imágenes? ¿Por qué no duele el cerebro? ¿Qué hace la dopamina? La guía <em>El cerebro: cómo percibimos, pensamos y sentimos</em> explica el órgano que sufre la migraña, con infografías interactivas y la misma escala de evidencia.</p>
+      <a class="btn" href="https://cerebro.smasp.org"><?= icon('brain', 18) ?> Ir a la guía del cerebro</a></div>
+    </section>
+
     <section class="alarm">
       <?= icon('alert', 34) ?>
       <div><h2>Llama al 112 si…</h2>

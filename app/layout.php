@@ -65,6 +65,7 @@ function layout_start(string $title, string $desc = '', ?array $current = null, 
     ?>
     <a href="<?= h(url('indice')) ?>"><?= icon('list', 18) ?> Índice completo</a>
     <a href="<?= h(url('pagina/sobre-esta-guia')) ?>"><?= icon('shield', 18) ?> Sobre esta guía</a>
+    <a href="https://cerebro.smasp.org"><?= icon('brain', 18) ?> Guía hermana: el cerebro</a>
     <a href="<?= h(url('completo')) ?>"><?= icon('print', 18) ?> Versión para imprimir</a>
   </nav>
 </aside>
@@ -80,7 +81,7 @@ function layout_end(array $opts = []): void {
 </div>
 <footer class="foot">
   <p><strong>Aviso:</strong> esta guía es divulgativa y de consulta. No sustituye el diagnóstico ni el tratamiento de un profesional sanitario. Ante una urgencia, llama al 112.</p>
-  <p>Una utilidad de <a href="<?= h($c['web_smasp']) ?>">SMASP</a>. Edición de diciembre de 2026. <a href="<?= h(url('pagina/sobre-esta-guia')) ?>">Cómo se elabora y cómo citarla</a>. Sin cookies ni seguimiento.<?php if ($c['contacto']): ?> <a href="mailto:<?= h($c['contacto']) ?>">Contacto y sugerencias</a>.<?php endif; ?></p>
+  <p>Una utilidad de <a href="<?= h($c['web_smasp']) ?>">SMASP</a>. Edición de diciembre de 2026. <a href="<?= h(url('pagina/sobre-esta-guia')) ?>">Cómo se elabora y cómo citarla</a>. Guía hermana: <a href="https://cerebro.smasp.org">El cerebro</a>. Sin cookies ni seguimiento.<?php if ($c['contacto']): ?> <a href="mailto:<?= h($c['contacto']) ?>">Contacto y sugerencias</a>.<?php endif; ?></p>
 </footer>
 <script src="<?= h(url('assets/app.js')) ?>?v=<?= @filemtime(dirname(__DIR__) . '/assets/app.js') ?: 1 ?>" defer></script>
 <?php if (!empty($opts['visual'])): ?><script src="<?= h(url('assets/visual.js')) ?>?v=<?= @filemtime(dirname(__DIR__) . '/assets/visual.js') ?: 1 ?>" defer></script><?php endif; ?>
