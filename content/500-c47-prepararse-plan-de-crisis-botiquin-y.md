@@ -41,7 +41,7 @@ Un neceser en el bolso, la mochila o el cajón del trabajo con:
 
 ## La escalera de alivio
 
-![Figura 42.1. Qué hacer cuando empieza un ataque. Las medidas caseras se suman a la medicación; en los ataques moderados o intensos no la sustituyen. Elaboración propia.](img/fig_primeros60.png){width=15cm}
+![Figura 47.1. Qué hacer cuando empieza un ataque. Las medidas caseras se suman a la medicación; en los ataques moderados o intensos no la sustituyen. Elaboración propia.](img/fig_primeros60.png){width=15cm}
 
 1. **Minuto 0:** medicación del plan, cuando el dolor aún es leve (con aura, al empezar el dolor).
 2. **Minutos 1-15:** retirarse a un sitio oscuro y silencioso; frío; agua a sorbos.

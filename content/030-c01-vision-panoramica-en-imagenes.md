@@ -26,7 +26,7 @@ La tercera infografía organiza la información en tres niveles —origen, gesti
 
 La cuarta infografía resume dos líneas de investigación que generan mucho interés: la hipótesis de un déficit energético neuronal (y los nutrientes que intervienen en el metabolismo mitocondrial, como magnesio, riboflavina y coenzima Q10) y la relación entre intestino y cerebro. Son campos prometedores, pero con niveles de evidencia muy diferentes: el magnesio y la riboflavina tienen ensayos clínicos favorables; los probióticos o el ayuno, todavía poca evidencia sólida.
 
-![Figura 1.4. Nutrición mitocondrial y eje intestino-cerebro. La figura menciona el ayuno y los cuerpos cetónicos: requieren supervisión y su evidencia es limitada (capítulo 28).](img/image4.jpg){width=16cm}
+![Figura 1.4. Nutrición mitocondrial y eje intestino-cerebro. La figura menciona el ayuno y los cuerpos cetónicos: requieren supervisión y su evidencia es limitada (capítulo 31).](img/image4.jpg){width=16cm}
 
 ::: {custom-style="Recuadro Alerta"}
 **Una nota de prudencia.** Estos esquemas sirven para fijar ideas, pero la migraña real es más matizada que cualquier infografía. Las dietas cetogénicas, los suplementos a dosis altas y algunos dispositivos requieren supervisión médica. Las imágenes son una puerta de entrada a los capítulos donde cada tema se trata con su evidencia.

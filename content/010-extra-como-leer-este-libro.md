@@ -17,7 +17,7 @@ toc-title: "Índice"
 
 Este libro está pensado para tres lectores a la vez: la persona que convive con la migraña y quiere entender lo que le pasa, la persona curiosa que nunca ha estudiado neurología y el profesional sanitario o científico que busca una visión de conjunto actualizada y con referencias. Para que los tres puedan avanzar sin tropezar, el texto usa siempre el mismo orden: primero la idea con palabras sencillas y, a menudo, una comparación; después, los detalles que un especialista reconocerá.
 
-Si tienes migraña y buscas sobre todo consejos prácticos —qué evitar, qué hábitos ayudan, qué hacer en casa cuando empieza el dolor, qué productos de herbolario y qué aparatos existen—, puedes empezar directamente por la **Parte VII, «Manual práctico de autocuidado» (capítulos 40 a 56)**, con rutinas diarias y un programa de 30 días, y volver después al resto.
+Si tienes migraña y buscas sobre todo consejos prácticos —qué evitar, qué hábitos ayudan, qué hacer en casa cuando empieza el dolor, qué productos de herbolario y qué aparatos existen—, puedes empezar directamente por la **Parte VII, «Manual práctico de autocuidado» (capítulos 45 a 61)**, con rutinas diarias y un programa de 30 días, y volver después al resto.
 
 Además del texto principal hay cinco tipos de recuadros:
 

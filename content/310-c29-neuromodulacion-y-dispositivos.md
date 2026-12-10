@@ -12,7 +12,7 @@ Los dispositivos de **neuromodulación** aplican estímulos eléctricos o magné
 | Nerivio | Neuromodulación eléctrica a distancia en el brazo, controlada por una aplicación (empresa Theranica) | Agudo y preventivo; marca CE para adolescentes y adultos; en EE. UU., autorizado desde los 8 años | Yarnitsky (2019): 37 % sin dolor a las 2 h frente a 18 % con simulación |
 | Relivion | Estimulación combinada de ramas del trigémino y nervios occipitales | Agudo | Autorizado por la FDA en 2021 |
 
-En el capítulo 48 hay una ficha práctica de cada aparato (cómo se usa, ventajas, inconvenientes y acceso en España) y otras opciones tecnológicas caseras (frío, luz verde, filtros de luz).
+En el capítulo 53 hay una ficha práctica de cada aparato (cómo se usa, ventajas, inconvenientes y acceso en España) y otras opciones tecnológicas caseras (frío, luz verde, filtros de luz).
 
 **Técnicas invasivas** como la estimulación del nervio occipital mayor con electrodos implantados o la estimulación del ganglio esfenopalatino se reservan para casos muy refractarios en centros especializados y tienen evidencia limitada en la migraña.
 

@@ -32,14 +32,14 @@ Un recordatorio en el móvil o en el ordenador ayuda a no olvidarlas.
 
 - **Come a la hora habitual**, sin saltarte la comida aunque haya prisa.
 - **Tentempié a media tarde** si la cena será tarde.
-- **Ejercicio** 3-4 días por semana (capítulo 47); la tarde suele ser un buen momento, siempre que no termine justo antes de dormir.
+- **Ejercicio** 3-4 días por semana (capítulo 52); la tarde suele ser un buen momento, siempre que no termine justo antes de dormir.
 
 ## Rutina de la noche (20 minutos)
 
 1. **Cena ligera 2-3 horas antes de acostarte.**
 2. **Luz tenue** en casa la última hora; pantallas fuera o en modo nocturno con brillo mínimo.
 3. **Ducha templada**, si te ayuda a relajarte.
-4. **Diez minutos de relajación**: relajación muscular progresiva abreviada o escáner corporal (capítulo 46).
+4. **Diez minutos de relajación**: relajación muscular progresiva abreviada o escáner corporal (capítulo 51).
 5. **Estiramientos suaves** de cuello y espalda (5 minutos).
 6. **Anota el día en el diario** (1 minuto).
 7. **Acuéstate a una hora parecida** todos los días, en una habitación oscura, silenciosa y fresca.

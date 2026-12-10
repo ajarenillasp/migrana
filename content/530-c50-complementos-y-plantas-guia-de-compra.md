@@ -1,8 +1,8 @@
-<!-- revisado: 2026-12-04 -->
+<!-- revisado: 2026-12-10 -->
 
 # Complementos y plantas: guía de compra y uso
 
-El capítulo 29 resume la evidencia científica de cada suplemento. Este capítulo es la guía práctica: **qué comprar, cómo leer la etiqueta, cómo tomarlo, con qué no mezclarlo y cómo saber si funciona**.
+El capítulo 32 resume la evidencia científica de cada suplemento. Este capítulo es la guía práctica: **qué comprar, cómo leer la etiqueta, cómo tomarlo, con qué no mezclarlo y cómo saber si funciona**.
 
 ## La pirámide de prioridades
 
@@ -19,7 +19,7 @@ El capítulo 29 resume la evidencia científica de cada suplemento. Este capítu
 - **Efectos adversos:** diarrea (reduce la dosis o cambia de forma), molestias abdominales.
 - **Precauciones:** no tomarlo con **insuficiencia renal** sin control médico. Separar al menos 2-4 horas de algunos antibióticos (quinolonas, tetraciclinas), la levotiroxina y los bifosfonatos.
 
-![Figura 45.1. Contenido aproximado de magnesio elemental de las sales más habituales y cantidad de sal necesaria para aportar 400 mg de magnesio. Elaboración propia.](img/fig_magnesio.png){width=14cm}
+![Figura 50.1. Contenido aproximado de magnesio elemental de las sales más habituales y cantidad de sal necesaria para aportar 400 mg de magnesio. Elaboración propia.](img/fig_magnesio.png){width=14cm}
 
 ## Riboflavina (vitamina B2)
 
@@ -87,6 +87,32 @@ Muchos productos combinan magnesio, B2, Q10, matricaria y otras sustancias. **Ve
 - Desconfía de las promesas de «curar» la migraña o de efectos «inmediatos».
 - Mira el **coste por mes** a la dosis estudiada, no por envase.
 - Consulta las alertas de la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) si un producto te genera dudas.
+
+## Las formas de magnesio, comparadas
+
+La cantidad que importa es el **magnesio elemental**, no el peso total del compuesto. Varía mucho entre formas:
+
+| Forma | Magnesio elemental aproximado | Tolerancia digestiva | Comentario |
+|---|---|---|---|
+| Óxido de magnesio | ~60 % | Diarrea frecuente | Barato y con más magnesio por pastilla; se absorbe peor |
+| Carbonato de magnesio | ~28 % | Media | Frecuente en antiácidos |
+| Citrato de magnesio | ~16 % | Media; puede ser laxante | Buena absorción; el más usado en estudios recientes |
+| Lactato de magnesio | ~12 % | Buena | Suave para el estómago |
+| Bisglicinato (glicinato) de magnesio | ~14 % | Muy buena | Menos diarrea; más caro |
+| Cloruro de magnesio | ~12 % | Media; sabor amargo | Popular en España |
+
+**Cómo calcularlo.** Si la etiqueta dice «citrato de magnesio 1.000 mg» y no indica el elemental, aporta unos 160 mg de magnesio. Para llegar a 400-600 mg de magnesio elemental harían falta tres o cuatro comprimidos al día. La mayoría de las etiquetas indican el magnesio elemental y su porcentaje del valor de referencia: ese es el dato que hay que mirar.
+
+**Repartir la dosis** en dos o tres tomas con las comidas mejora la tolerancia. Si aparece diarrea, cambia a otra forma o baja la dosis.
+
+## Lo que no conviene tomar
+
+::: {custom-style="Recuadro Chisme"}
+- **Petasita** (*Petasites hybridus*): eficaz en algunos ensayos antiguos, pero se asoció a casos de daño hepático grave por sus alcaloides. No hay garantías sobre los productos que se venden por internet. **No recomendada.**
+- **Productos «para la migraña» con veinte ingredientes**: dosis bajas de muchas cosas, ninguna en la cantidad estudiada.
+- **Megadosis de vitamina B6, de vitamina A o de niacina**: sin evidencia en la migraña y con toxicidad conocida a dosis altas.
+- **Productos con cafeína o con guaraná oculta**: pueden empeorar la cefalea por uso excesivo y el sueño.
+:::
 
 ## Protocolo de prueba de 12 semanas
 

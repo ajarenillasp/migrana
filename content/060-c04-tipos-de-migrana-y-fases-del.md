@@ -13,7 +13,7 @@ La ICHD-3 distingue varios tipos y subtipos. Los más relevantes son:
 - **Migraña retiniana.** Episodios repetidos de alteración visual en **un solo ojo**. Es muy poco frecuente y obliga a descartar causas oculares y vasculares.
 - **Migraña crónica.** Cefalea durante 15 o más días al mes durante más de tres meses, de los cuales al menos 8 días tienen características de migraña o responden a tratamientos específicos de migraña.
 - **Migraña vestibular.** Episodios de vértigo (de minutos a días) en personas con historia de migraña, con síntomas migrañosos en al menos la mitad de los episodios. Figura en el apéndice de la ICHD-3 y está definida por un consenso de la Bárány Society y la IHS. Está muy infradiagnosticada.
-- **Migraña relacionada con la menstruación** y **migraña menstrual pura**, que se describen en el capítulo 30.
+- **Migraña relacionada con la menstruación** y **migraña menstrual pura**, que se describen en el capítulo 33.
 
 ## Las cuatro fases del ataque
 

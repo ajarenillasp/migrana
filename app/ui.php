@@ -56,13 +56,7 @@ function part_theme(?string $partSlug): array {
 
 // Icono temático por capítulo (para tarjetas)
 function chapter_icon(int $n): string {
-    $map = [1 => 'eye', 2 => 'brain', 3 => 'book', 4 => 'clock', 5 => 'brain', 6 => 'brain', 7 => 'waves', 8 => 'brain', 9 => 'flask', 10 => 'flask',
-        11 => 'flask', 12 => 'flask', 13 => 'flask', 14 => 'brain', 15 => 'users', 16 => 'apple', 17 => 'alert', 18 => 'stethoscope', 19 => 'eye',
-        20 => 'heart', 21 => 'pill', 22 => 'compass', 23 => 'pill', 24 => 'shield', 25 => 'alert', 26 => 'waves', 27 => 'yoga', 28 => 'apple',
-        29 => 'leaf', 30 => 'users', 31 => 'heart', 32 => 'users', 33 => 'users', 34 => 'moon', 35 => 'sun', 36 => 'list', 37 => 'compass',
-        38 => 'users', 39 => 'flask', 40 => 'brain', 41 => 'shield', 42 => 'kit', 43 => 'snow', 44 => 'hand', 45 => 'leaf', 46 => 'wind',
-        47 => 'run', 48 => 'waves', 49 => 'stethoscope', 50 => 'apple', 51 => 'compass', 52 => 'search', 53 => 'sun', 54 => 'calendar',
-        55 => 'waves', 56 => 'traffic', 57 => 'book'];
+    $map = [1 => 'eye', 2 => 'brain', 3 => 'book', 4 => 'clock', 5 => 'brain', 6 => 'brain', 7 => 'waves', 8 => 'brain', 9 => 'flask', 10 => 'flask', 11 => 'flask', 12 => 'flask', 13 => 'flask', 14 => 'brain', 15 => 'users', 16 => 'apple', 17 => 'alert', 18 => 'stethoscope', 19 => 'eye', 20 => 'heart', 21 => 'pill', 22 => 'eye', 23 => 'heart', 24 => 'compass', 25 => 'pill', 26 => 'shield', 27 => 'pill', 28 => 'alert', 29 => 'waves', 30 => 'yoga', 31 => 'apple', 32 => 'leaf', 33 => 'users', 34 => 'heart', 35 => 'users', 36 => 'users', 37 => 'moon', 38 => 'sun', 39 => 'list', 40 => 'compass', 41 => 'stethoscope', 42 => 'users', 43 => 'shield', 44 => 'flask', 45 => 'brain', 46 => 'shield', 47 => 'kit', 48 => 'snow', 49 => 'hand', 50 => 'leaf', 51 => 'wind', 52 => 'run', 53 => 'waves', 54 => 'stethoscope', 55 => 'apple', 56 => 'compass', 57 => 'search', 58 => 'sun', 59 => 'calendar', 60 => 'waves', 61 => 'traffic', 62 => 'book'];
     return $map[$n] ?? 'book';
 }
 

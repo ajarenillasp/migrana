@@ -11,24 +11,24 @@ Los desencadenantes no causan la migraña, pero llenan el vaso. Casi nunca actú
 | **Estrés, y sobre todo su final** (fin de semana, vacaciones, después de un examen) | Los cambios bruscos de la actividad del sistema de alerta alteran el umbral | Pausas breves durante el día; relajación diaria, no solo en crisis; aterrizar de forma gradual al empezar las vacaciones manteniendo horarios |
 | **Dormir poco, mucho o a deshoras** | El hipotálamo, que regula el sueño, participa en el inicio del ataque | Levantarse a la misma hora todos los días, también festivos; siestas cortas |
 | **Saltarse comidas o ayunar** | Falta de energía para un cerebro con poco margen | Desayunar siempre; no pasar más de 4-5 horas sin comer durante el día; llevar un tentempié |
-| **La menstruación** | Caída de estrógenos | Anotar los ciclos; preguntar por la miniprofilaxis (capítulo 30) |
+| **La menstruación** | Caída de estrógenos | Anotar los ciclos; preguntar por la miniprofilaxis (capítulo 33) |
 | **Cambios de tiempo** | Mecanismo desconocido; afecta solo a una parte de los pacientes | No se puede evitar: esos días, cuidar especialmente el resto de factores y llevar la medicación |
 | **Luz intensa o parpadeante, pantallas** | Procesamiento visual más intenso, sobre todo antes del ataque | Gafas de sol al aire libre; brillo bajo y modo nocturno; regla 20-20-20 (cada 20 minutos, mirar 20 segundos a 6 metros) |
 | **Ruido** | Hipersensibilidad sensorial | Tapones o cascos con cancelación de ruido |
 | **Olores fuertes** | Activación directa del trigémino (canal TRPA1) | Ventilar; evitar perfumes intensos, humo y disolventes |
 | **Alcohol**, sobre todo vino tinto y destilados | Mecanismo no aclarado | Evitarlo si lo identificas; si no, poca cantidad, con comida y agua, nunca en días de riesgo |
-| **Cafeína: exceso o retirada brusca** | Dependencia y abstinencia | Máximo unos 2 cafés al día, siempre a la misma hora; reducir poco a poco si hace falta (tabla del capítulo 50) |
+| **Cafeína: exceso o retirada brusca** | Dependencia y abstinencia | Máximo unos 2 cafés al día, siempre a la misma hora; reducir poco a poco si hace falta (tabla del capítulo 55) |
 | **Deshidratación** | Plausible y frecuente en la práctica | Beber a lo largo del día, más con calor y ejercicio |
-| **Algunos alimentos** | Afectan a una minoría; a menudo el antojo es un síntoma del pródromo | Nada de dietas de eliminación a ciegas; prueba de retirada y reintroducción (capítulo 50) |
-| **Ejercicio intenso sin preparación** | Esfuerzo brusco, deshidratación, falta de comida | Calentar, beber, comer algo antes, progresar poco a poco. El ejercicio regular previene (capítulo 47) |
-| **Viajes y husos horarios** | Alteran sueño, comidas e hidratación | Capítulo 51 |
-| **Tensión cervical y postura** | El dolor cervical se suma al de la migraña | Ergonomía, pausas, automasaje y estiramientos (capítulo 44) |
+| **Algunos alimentos** | Afectan a una minoría; a menudo el antojo es un síntoma del pródromo | Nada de dietas de eliminación a ciegas; prueba de retirada y reintroducción (capítulo 55) |
+| **Ejercicio intenso sin preparación** | Esfuerzo brusco, deshidratación, falta de comida | Calentar, beber, comer algo antes, progresar poco a poco. El ejercicio regular previene (capítulo 52) |
+| **Viajes y husos horarios** | Alteran sueño, comidas e hidratación | Capítulo 56 |
+| **Tensión cervical y postura** | El dolor cervical se suma al de la migraña | Ergonomía, pausas, automasaje y estiramientos (capítulo 49) |
 | **Presión sobre la cabeza** (coletas, gorras, gafas de natación, cascos) | Cefalea por compresión externa | Peinados sueltos; ajustar cascos y gafas |
 | **Demasiados analgésicos** | Cefalea por uso excesivo (capítulo 21) | Contar días con pastilla; más de 2 por semana, consultar |
 | **Algunos medicamentos** (nitratos, sildenafilo, tratamientos hormonales) | Liberan óxido nítrico o alteran hormonas | Comentar con el médico si notas relación |
 | **Tabaco** | Desencadenante sensorial; en la migraña con aura, factor de riesgo de ictus | Dejarlo, con ayuda del centro de salud |
 
-![Figura 41.1. Desencadenantes referidos por los pacientes en el estudio de Kelman (2007). Recuerda que se trata de percepciones, no de causas demostradas.](img/fig_desencadenantes.png){width=13cm}
+![Figura 46.1. Desencadenantes referidos por los pacientes en el estudio de Kelman (2007). Recuerda que se trata de percepciones, no de causas demostradas.](img/fig_desencadenantes.png){width=13cm}
 
 ## Cómo descubrir tus propios desencadenantes
 
@@ -63,4 +63,4 @@ Muchas personas descubren que sus ataques se concentran en momentos previsibles.
 | Periodos de exámenes, cierres de proyecto | Estrés, menos sueño, comidas irregulares | Planificar pausas, no sacrificar el sueño, comidas programadas |
 | Verano y olas de calor | Deshidratación, sueño peor, luz intensa | Agua y sales, gafas de sol, sombrero, ventilación nocturna |
 | Navidad y celebraciones | Alcohol, comidas tardías, sueño irregular | Limitar el alcohol, mantener la hora de despertar, no saltarse comidas previas |
-| Viajes | Sueño, comidas, deshidratación | Capítulo 51 |
+| Viajes | Sueño, comidas, deshidratación | Capítulo 56 |

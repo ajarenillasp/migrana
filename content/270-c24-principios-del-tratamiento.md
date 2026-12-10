@@ -27,7 +27,7 @@ La idea de fondo es que un paciente que pasa de 20 a 10 días ha mejorado un 50 
 
 En los ensayos de migraña el **efecto placebo es grande**: en prevención, un 20-40 % de los pacientes que reciben placebo reduce sus días de migraña a la mitad, y en el tratamiento del ataque alrededor de un 10 % queda sin dolor a las dos horas con placebo. Por eso, la cifra que importa no es el porcentaje de respondedores con el fármaco, sino la **diferencia respecto al placebo** (la «ganancia terapéutica») o el **número necesario a tratar (NNT)**: cuántas personas hay que tratar para que una más se beneficie gracias al fármaco.
 
-![Figura 22.1. Tasas de respondedores (≥50 % de reducción de días de migraña) con fármaco y con placebo en ensayos pivotales de prevención. Esta figura sustituye a la de la edición anterior, que mostraba porcentajes sin grupo placebo y sin fuente.](img/fig_eficacia_placebo.png){width=15cm}
+![Figura 24.1. Tasas de respondedores (≥50 % de reducción de días de migraña) con fármaco y con placebo en ensayos pivotales de prevención. Esta figura sustituye a la de la edición anterior, que mostraba porcentajes sin grupo placebo y sin fuente.](img/fig_eficacia_placebo.png){width=15cm}
 
 ::: {custom-style="Recuadro Clave"}
 **Idea clave.** El mejor tratamiento es el que combina un plan para cada ataque, un preventivo cuando la frecuencia lo justifica y unos hábitos que estabilicen el umbral. El objetivo actual no es solo «mejorar», sino llegar, si es posible, a menos de cuatro días al mes con migraña.

@@ -14,7 +14,7 @@ No es un problema de los vasos sanguíneos, ni de la vista, ni de las cervicales
 |---|---|---|---|
 | **Aviso (pródromo)** | Horas o 1-2 días antes | Bostezos, cansancio, antojos de dulce, irritabilidad, cuello rígido, ganas de orinar, molestia con la luz | Cuidar especialmente sueño, comidas y agua; tener la medicación a mano; evitar sumar desencadenantes |
 | **Aura** (solo en un tercio de las personas) | 5-60 minutos | Luces en zigzag, zona ciega, hormigueo que sube por la mano, dificultad para hablar | No conducir; sentarse; preparar la medicación para cuando empiece el dolor |
-| **Dolor** | 4-72 horas | Dolor pulsátil, náuseas, foto y fonofobia, empeora al moverse | Tratar pronto; oscuridad, frío, reposo (capítulos 42 y 43) |
+| **Dolor** | 4-72 horas | Dolor pulsátil, náuseas, foto y fonofobia, empeora al moverse | Tratar pronto; oscuridad, frío, reposo (capítulos 47 y 48) |
 | **Resaca (posdromo)** | Hasta 1-2 días | Agotamiento, «niebla mental», sensibilidad residual | Descanso, hidratación, actividad suave; no recuperar el tiempo perdido de golpe |
 
 ## El umbral y el vaso

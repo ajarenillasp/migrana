@@ -74,7 +74,7 @@ La gran mayoría de las cefaleas son primarias. Pero algunas señales obligan a 
 
 ## Diagnóstico diferencial
 
-![Figura 18.1. Algoritmo diagnóstico simplificado ante una cefalea recurrente. La indicación de prevención con anticuerpos anti-CGRP está sujeta en España a criterios de financiación (capítulo 24).](img/image23.png){width=13cm}
+![Figura 18.1. Algoritmo diagnóstico simplificado ante una cefalea recurrente. La indicación de prevención con anticuerpos anti-CGRP está sujeta en España a criterios de financiación (capítulo 26).](img/image23.png){width=13cm}
 
 | Cefalea | Características clave | Diferencia con la migraña |
 |---|---|---|

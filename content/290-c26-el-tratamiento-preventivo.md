@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-09 -->
+<!-- revisado: 2026-12-10 -->
 
 # El tratamiento preventivo
 
@@ -72,6 +72,34 @@ Son los primeros fármacos diseñados específicamente para **prevenir** la migr
 - **Rimegepant** 75 mg cada 48 horas en migraña episódica.
 
 Son una opción oral para quienes prefieren no inyectarse y permiten suspender o reiniciar el tratamiento con rapidez.
+
+## Elegir el preventivo según tu perfil
+
+| Si además tienes… | Suelen preferirse | Mejor evitar |
+|---|---|---|
+| Hipertensión | Propranolol, metoprolol, candesartán | — |
+| Asma | Candesartán, topiramato, anti-CGRP | Betabloqueantes |
+| Insomnio | Amitriptilina por la noche | — |
+| Depresión o ansiedad | Venlafaxina, amitriptilina | Flunarizina (puede empeorar la depresión) y, con cautela, topiramato |
+| Sobrepeso u obesidad | Topiramato, anti-CGRP, atogepant | Amitriptilina, flunarizina, valproato (aumentan el peso) |
+| Bajo peso o trastorno de la conducta alimentaria | Propranolol, amitriptilina a dosis bajas | Topiramato |
+| Cálculos renales | — | Topiramato |
+| Deseo de embarazo próximo | Medidas no farmacológicas; propranolol si es necesario, con planificación | Topiramato, valproato, candesartán; los anti-CGRP se suspenden antes de buscar el embarazo |
+| Hipotensión o mareos | Topiramato, anti-CGRP | Betabloqueantes, candesartán |
+| Deportista de resistencia | Candesartán, topiramato, anti-CGRP | Betabloqueantes (limitan el rendimiento) |
+| Estreñimiento | Topiramato, propranolol | Erenumab, atogepant, amitriptilina |
+| Migraña vestibular | Flunarizina, propranolol, venlafaxina, anti-CGRP | — |
+
+## Qué se puede esperar
+
+- En los ensayos clínicos, entre el **40 y el 60 %** de las personas que toman un preventivo eficaz consiguen reducir a la mitad sus días de migraña, frente a un **25-40 %** con placebo. El efecto placebo es grande en la migraña y no significa que el beneficio sea imaginario: forma parte de cualquier mejoría.
+- Una minoría, en torno a uno de cada cinco con los anticuerpos anti-CGRP, consigue reducciones del 75 % o más.
+- Que un preventivo no funcione **no predice** que el siguiente vaya a fallar: los mecanismos son distintos. Los anticuerpos anti-CGRP funcionan incluso en personas que no respondieron a varios preventivos clásicos.
+- Los efectos adversos suelen ser peores las primeras semanas. Si son leves, merece la pena esperar a que cedan antes de abandonar.
+
+## Combinar preventivos
+
+Cuando un preventivo funciona solo en parte, a veces se añade otro de mecanismo distinto, por ejemplo un anticuerpo anti-CGRP con toxina botulínica en la migraña crónica, o propranolol con amitriptilina. Los estudios observacionales sugieren un beneficio adicional en algunos pacientes, pero los ensayos son escasos. Lo decide el neurólogo. Evidencia: **C**.
 
 ## Financiación en España
 

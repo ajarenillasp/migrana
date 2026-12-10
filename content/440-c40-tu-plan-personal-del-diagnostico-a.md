@@ -4,9 +4,11 @@
 
 Este capítulo resume el libro en un itinerario práctico. Cada persona es distinta y el plan debe acordarse con el médico, pero el orden lógico es casi siempre el mismo.
 
-![Figura 37.1. Intervención por fases. Cada fase se construye sobre la anterior y su efecto se mide con el diario. La figura procede de la edición anterior: sus fases 2 y 3 (capa antiinflamatoria y eje intestinal) se consideran hoy opcionales y de evidencia limitada.](img/image32.png){width=14cm}
+![Figura 40.1. Intervención por fases. Cada fase se construye sobre la anterior y su efecto se mide con el diario. La figura procede de la edición anterior: sus fases 2 y 3 (capa antiinflamatoria y eje intestinal) se consideran hoy opcionales y de evidencia limitada.](img/image32.png){width=14cm}
 
 ## Paso 1. Un diagnóstico preciso
+
+El capítulo 41 explica cómo preparar la consulta para aprovecharla al máximo.
 
 - Confirmar que se trata de migraña (criterios del capítulo 18) y descartar señales de alarma.
 - Definir el tipo: con o sin aura, episódica o crónica, relacionada con la menstruación, con uso excesivo de medicación.

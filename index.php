@@ -54,7 +54,7 @@ function aura_svg(): string {
 // ---------- Portada ----------
 function page_home(): void {
     layout_start('Inicio', 'Guía de referencia sobre la migraña: entenderla, prevenir los ataques y aliviar el dolor, con cada remedio clasificado según la evidencia.', null, true);
-    $partVII = find_cap(40)['part'] ?? '';
+    $partVII = find_cap(45)['part'] ?? '';
     ?>
     <section class="hero">
       <div>
@@ -87,21 +87,21 @@ function page_home(): void {
       <h2>Herramientas para el día a día</h2>
       <p class="intro">Lo práctico, sin rodeos: qué hacer en casa, cómo prevenir y qué merece la pena comprar.</p>
       <div class="bento">
-        <a class="tile big" href="<?= h(url('capitulo/54')) ?>">
+        <a class="tile big" href="<?= h(url('capitulo/59')) ?>">
           <span class="tile-ico"><?= icon('calendar', 26) ?></span>
           <div><strong>Programa de 30 días para prevenir la migraña</strong><span class="d">Un cambio nuevo cada semana, con casillas para marcar y un balance final para llevar al médico.</span></div>
           <div class="weeks"><i><b>1</b>La base: sueño y comidas</i><i><b>2</b>Desencadenantes y entorno</i><i><b>3</b>Ejercicio y relajación</i><i><b>4</b>Plan y balance</i></div>
         </a>
         <?php
         $tiles = [
-            [43, 'snow', 'Remedios caseros', 'Frío, oscuridad, cafeína y respiración, con su evidencia.', '#3E6FA8', 'var(--tint-blue)'],
-            [41, 'shield', 'Prevenir', 'Desencadenantes, diez hábitos y calendario de riesgo.', '#3C8D5A', 'var(--tint-green)'],
-            [44, 'hand', 'Masaje y estiramientos', 'Automasaje de 10 minutos y puntos de acupresión.', '#7B5EA7', 'var(--tint-violet)'],
-            [45, 'leaf', 'Complementos', 'Magnesio, B2, Q10: cómo elegirlos y leer la etiqueta.', '#3C8D5A', 'var(--tint-green)'],
-            [53, 'sun', 'Rutinas diarias', 'Mañana, trabajo, noche y yoga suave.', '#B57A12', 'var(--tint-amber)'],
-            [48, 'waves', 'Dispositivos', 'Cefaly, Nerivio, gammaCore y opciones baratas.', '#2F7F86', 'var(--tint-blue)'],
-            [46, 'wind', 'Mente y cuerpo', 'Relajación, biofeedback, mindfulness y tai chi.', '#7B5EA7', 'var(--tint-violet)'],
-            [47, 'run', 'Ejercicio', 'Un programa de 12 semanas que no desencadena ataques.', '#C4553D', 'var(--tint-red)'],
+            [48, 'snow', 'Remedios caseros', 'Frío, oscuridad, cafeína y respiración, con su evidencia.', '#3E6FA8', 'var(--tint-blue)'],
+            [46, 'shield', 'Prevenir', 'Desencadenantes, diez hábitos y calendario de riesgo.', '#3C8D5A', 'var(--tint-green)'],
+            [49, 'hand', 'Masaje y estiramientos', 'Automasaje de 10 minutos y puntos de acupresión.', '#7B5EA7', 'var(--tint-violet)'],
+            [50, 'leaf', 'Complementos', 'Magnesio, B2, Q10: cómo elegirlos y leer la etiqueta.', '#3C8D5A', 'var(--tint-green)'],
+            [58, 'sun', 'Rutinas diarias', 'Mañana, trabajo, noche y yoga suave.', '#B57A12', 'var(--tint-amber)'],
+            [53, 'waves', 'Dispositivos', 'Cefaly, Nerivio, gammaCore y opciones baratas.', '#2F7F86', 'var(--tint-blue)'],
+            [51, 'wind', 'Mente y cuerpo', 'Relajación, biofeedback, mindfulness y tai chi.', '#7B5EA7', 'var(--tint-violet)'],
+            [52, 'run', 'Ejercicio', 'Un programa de 12 semanas que no desencadena ataques.', '#C4553D', 'var(--tint-red)'],
         ];
         foreach ($tiles as [$n, $ic, $t, $d, $c, $tt]): ?>
           <a class="tile" href="<?= h(url('capitulo/' . $n)) ?>" style="--tc:<?= $c ?>;--tt:<?= $tt ?>">
@@ -118,10 +118,10 @@ function page_home(): void {
       <div class="semaforo">
         <?php
         $sem = [
-            ['Constatado', 'Varios ensayos; recomendado', '#3C8D5A', [['Sueño y comidas regulares', 41], ['Ejercicio aeróbico y de fuerza', 47], ['Relajación y biofeedback', 46], ['Magnesio y riboflavina', 45], ['Frío local en el ataque', 43], ['Cefaly, Nerivio, gammaCore', 48], ['Tratar pronto el ataque', 23]]],
-            ['Prometedor', 'Algún ensayo favorable', '#E0B43A', [['Yoga y tai chi', 46], ['Coenzima Q10, melatonina', 45], ['Dieta rica en omega-3', 50], ['Estímulo vagal en la oreja', 55], ['Luz verde', 48], ['Acupresión para la náusea', 44], ['Masaje terapéutico', 44]]],
-            ['Dudoso', 'Poca evidencia o de baja calidad', '#D9822B', [['Ventosas', 56], ['Luz roja y láser', 55], ['Aceites de CBD de tienda', 56], ['Punción seca, osteopatía', 44], ['Magnesio por la piel', 56], ['Pistolas de masaje', 55], ['Kinesiotape', 56]]],
-            ['Chisme', 'Sin pruebas o refutado', '#C4553D', [['Piercing daith', 56], ['Pulseras magnéticas', 56], ['Collares de ámbar', 56], ['Test de intolerancias IgG', 56], ['Homeopatía y reiki', 56], ['Detox y «limpiezas»', 56], ['Sueros de vitaminas', 56]]],
+            ['Constatado', 'Varios ensayos; recomendado', '#3C8D5A', [['Sueño y comidas regulares', 46], ['Ejercicio aeróbico y de fuerza', 52], ['Relajación y biofeedback', 51], ['Magnesio y riboflavina', 50], ['Frío local en el ataque', 48], ['Cefaly, Nerivio, gammaCore', 53], ['Tratar pronto el ataque', 25]]],
+            ['Prometedor', 'Algún ensayo favorable', '#E0B43A', [['Yoga y tai chi', 51], ['Coenzima Q10, melatonina', 50], ['Dieta rica en omega-3', 55], ['Estímulo vagal en la oreja', 60], ['Luz verde', 53], ['Acupresión para la náusea', 49], ['Masaje terapéutico', 49]]],
+            ['Dudoso', 'Poca evidencia o de baja calidad', '#D9822B', [['Ventosas', 61], ['Luz roja y láser', 60], ['Aceites de CBD de tienda', 61], ['Punción seca, osteopatía', 49], ['Magnesio por la piel', 61], ['Pistolas de masaje', 60], ['Kinesiotape', 61]]],
+            ['Chisme', 'Sin pruebas o refutado', '#C4553D', [['Piercing daith', 61], ['Pulseras magnéticas', 61], ['Collares de ámbar', 61], ['Test de intolerancias IgG', 61], ['Homeopatía y reiki', 61], ['Detox y «limpiezas»', 61], ['Sueros de vitaminas', 61]]],
         ];
         foreach ($sem as [$t, $w, $c, $list]): ?>
           <div class="sem-col" style="--sc:<?= $c ?>">
@@ -206,10 +206,10 @@ function page_now(): void {
         <p>Si es el peor dolor de tu vida y llegó de golpe, si hay fiebre con rigidez de nuca, debilidad, pérdida de visión, dificultad para hablar o confusión distintas de tu aura habitual, si sigue a un golpe en la cabeza, o si estás embarazada o en el posparto y es nuevo.</p></div>
       </section>
       <div class="now-links">
-        <a class="btn" href="<?= h(url('capitulo/43')) ?>"><?= icon('snow', 20) ?> Todos los remedios caseros</a>
-        <a class="btn" href="<?= h(url('capitulo/44')) ?>"><?= icon('hand', 20) ?> Acupresión para la náusea</a>
-        <a class="btn" href="<?= h(url('capitulo/42')) ?>"><?= icon('kit', 20) ?> Prepara tu plan y tu botiquín</a>
-        <a class="btn" href="<?= h(url('capitulo/25')) ?>"><?= icon('stethoscope', 20) ?> Qué hacen en urgencias</a>
+        <a class="btn" href="<?= h(url('capitulo/48')) ?>"><?= icon('snow', 20) ?> Todos los remedios caseros</a>
+        <a class="btn" href="<?= h(url('capitulo/49')) ?>"><?= icon('hand', 20) ?> Acupresión para la náusea</a>
+        <a class="btn" href="<?= h(url('capitulo/47')) ?>"><?= icon('kit', 20) ?> Prepara tu plan y tu botiquín</a>
+        <a class="btn" href="<?= h(url('capitulo/28')) ?>"><?= icon('stethoscope', 20) ?> Qué hacen en urgencias</a>
       </div>
     </section>
     <?php

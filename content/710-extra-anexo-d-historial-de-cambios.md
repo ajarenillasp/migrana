@@ -1,8 +1,19 @@
-<!-- revisado: 2026-12-09 -->
+<!-- revisado: 2026-12-10 -->
 
 # Anexo D. Historial de cambios {.unnumbered}
 
 Registro de las actualizaciones importantes. Las correcciones menores de redacción no se anotan.
+
+## 10 de diciembre de 2026 {.unnumbered}
+
+- Cinco capítulos nuevos:
+  - 22, formas especiales de migraña: vestibular, aura sin cefalea, hemipléjica, retiniana, nieve visual y síndromes de la infancia;
+  - 23, migraña, corazón e ictus;
+  - 27, la medicación en la práctica: cómo tomarla, interacciones y mitos;
+  - 41, cómo preparar la consulta médica;
+  - 43, derechos, trabajo y estudios en España.
+- Ampliados los capítulos de desencadenantes (17), tratamiento del ataque (25), tratamiento preventivo (26), remedios caseros (48) y complementos (50).
+- Renumeración: el libro pasa de 57 a 62 capítulos. Los capítulos a partir del antiguo 22 cambian de número; las referencias cruzadas, las figuras y los enlaces de la web se han actualizado.
 
 ## 9 de diciembre de 2026 {.unnumbered}
 

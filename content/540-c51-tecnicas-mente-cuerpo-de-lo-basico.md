@@ -34,7 +34,7 @@ Consisten en evocar imágenes o sugestiones de calma, calor en las manos o fresc
 
 ## Terapia cognitivo-conductual: herramientas para casa
 
-La TCC con un psicólogo es la forma más eficaz (capítulo 27), pero algunas de sus herramientas se pueden practicar:
+La TCC con un psicólogo es la forma más eficaz (capítulo 30), pero algunas de sus herramientas se pueden practicar:
 
 - **Detectar pensamientos catastróficos** («esto no se va a acabar nunca», «me va a arruinar el día»), escribirlos y buscar una alternativa más realista («los ataques terminan; tengo un plan»).
 - **Dosificar la actividad (*pacing*):** en días buenos, no hacer todo lo pendiente de golpe; en días malos, no abandonar todo. Planificar actividades en bloques con pausas.
@@ -57,6 +57,6 @@ En un ensayo en Hong Kong (Xie y cols., 2022), 82 mujeres con migraña episódic
 |---|---|
 | Tienes mucha tensión muscular | Relajación muscular progresiva, biofeedback electromiográfico |
 | Tienes ansiedad o miedo a los ataques | TCC, mindfulness |
-| Duermes mal | Relajación por la noche, TCC para el insomnio (capítulo 34) |
+| Duermes mal | Relajación por la noche, TCC para el insomnio (capítulo 37) |
 | Prefieres algo físico | Yoga suave, tai chi |
 | Te gustan los datos y la tecnología | Biofeedback con sensor o aplicación de respiración |

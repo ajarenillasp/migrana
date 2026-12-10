@@ -12,7 +12,7 @@ Las **mitocondrias** son las centrales energéticas de las células: mediante la
 
 - **Espectroscopía por resonancia magnética de fósforo** (³¹P-MRS): varios estudios desde los años ochenta, en especial del grupo de Montagna en Bolonia, describen entre ataques una menor proporción de fosfocreatina respecto al fosfato inorgánico y un aumento del ADP en la corteza occipital y en el músculo de personas con migraña, sobre todo con aura, compatibles con una menor reserva de energía. Los resultados no son uniformes entre estudios.
 - **Enfermedades mitocondriales**: la migraña, a menudo con aura, es muy frecuente en síndromes mitocondriales como MELAS.
-- **Respuesta a nutrientes mitocondriales**: la riboflavina (vitamina B2, precursora de los cofactores FAD y FMN de los complejos I y II) y la coenzima Q10 (transportador de electrones) han mostrado beneficio en ensayos pequeños (capítulo 29).
+- **Respuesta a nutrientes mitocondriales**: la riboflavina (vitamina B2, precursora de los cofactores FAD y FMN de los complejos I y II) y la coenzima Q10 (transportador de electrones) han mostrado beneficio en ensayos pequeños (capítulo 32).
 - **Sensibilidad al ayuno y a la hipoglucemia** como desencadenantes, y el posible efecto de las cetonas.
 
 ## Lo que todavía no se sabe

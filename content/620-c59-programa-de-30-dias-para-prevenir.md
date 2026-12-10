@@ -23,11 +23,11 @@ Un plan paso a paso para poner en marcha todo lo anterior sin agobio. La idea es
 | Tarea | Detalle | Hecho |
 |---|---|---|
 | Revisar el diario | ¿Qué pasó las 24-48 horas antes de cada ataque? | ☐ |
-| Cafeína | Fijar cantidad y hora; si es mucha, empezar a reducir (capítulo 50) | ☐ |
+| Cafeína | Fijar cantidad y hora; si es mucha, empezar a reducir (capítulo 55) | ☐ |
 | Pantallas y luz | Brillo, modo nocturno, regla 20-20-20, gafas de sol fuera | ☐ |
 | Ergonomía | Pantalla a la altura de los ojos, silla, pausas | ☐ |
-| Automasaje y estiramientos | Rutina de 10 minutos (capítulo 44), al menos 5 días | ☐ |
-| Botiquín | Preparar el neceser (capítulo 42) | ☐ |
+| Automasaje y estiramientos | Rutina de 10 minutos (capítulo 49), al menos 5 días | ☐ |
+| Botiquín | Preparar el neceser (capítulo 47) | ☐ |
 
 ## Semana 3: mover el cuerpo y calmar la mente
 
@@ -42,7 +42,7 @@ Un plan paso a paso para poner en marcha todo lo anterior sin agobio. La idea es
 
 | Tarea | Detalle | Hecho |
 |---|---|---|
-| Plan de crisis | Escribirlo y revisarlo con el médico (capítulo 42) | ☐ |
+| Plan de crisis | Escribirlo y revisarlo con el médico (capítulo 47) | ☐ |
 | Complemento | Si lo decides con tu médico, empezar **uno** (magnesio o riboflavina) y anotar la fecha | ☐ |
 | Ejercicio | Subir a 30-40 minutos y añadir un día de fuerza | ☐ |
 | Calendario de riesgo | Marcar los días de riesgo del mes siguiente (regla, viajes, cambios) | ☐ |

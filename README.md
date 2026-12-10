@@ -8,7 +8,7 @@ Versión web de la guía «Migraña: del gen a la sinapsis, del síntoma al trat
 
 ## Qué incluye
 
-- **57 capítulos** en siete partes, más páginas de presentación, epílogo y anexos.
+- **62 capítulos** en siete partes, más páginas de presentación, epílogo y anexos.
 - **Buscador** (`/buscar?q=...`) insensible a acentos.
 - **Asistente** (`/asistente`): responde solo con fragmentos del libro, cita el capítulo y avisa ante señales de alarma. Usa una API compatible con OpenAI (la misma configuración que SMASP Call).
 - **Versión completa** para imprimir o guardar en PDF (`/completo`) y **descarga en Word** (`descargas/`).

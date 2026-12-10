@@ -12,7 +12,7 @@ En un ensayo aleatorizado (Lawler y Cameron, 2006), 47 personas con migraña rec
 
 ## Mapa de puntos y zonas
 
-![Figura 44.1. Zonas para automasaje y puntos de acupresión más utilizados. Elaboración propia, esquema orientativo.](img/fig_acupresion.png){width=16cm}
+![Figura 49.1. Zonas para automasaje y puntos de acupresión más utilizados. Elaboración propia, esquema orientativo.](img/fig_acupresion.png){width=16cm}
 
 ## Rutina de automasaje (10 minutos, en días sin dolor intenso)
 

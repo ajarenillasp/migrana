@@ -4,7 +4,7 @@
 
 La tecnología aplicada a la migraña avanza deprisa y el mercado se llena de aparatos y aplicaciones. Este capítulo los clasifica según la evidencia a finales de 2026, con la misma escala del resto del libro y una etiqueta adicional: **CHISME**, para lo que se vende sin pruebas.
 
-![Figura 55.1. El semáforo de los remedios: clasificación orientativa según la evidencia disponible. Elaboración propia.](img/fig_semaforo.png){width=16cm}
+![Figura 60.1. El semáforo de los remedios: clasificación orientativa según la evidencia disponible. Elaboración propia.](img/fig_semaforo.png){width=16cm}
 
 ## Constatado: dispositivos con ensayos controlados
 
@@ -17,13 +17,13 @@ La tecnología aplicada a la migraña avanza deprisa y el mercado se llena de ap
 | Relivion | Estimulación combinada de trigémino y nervios occipitales | B-C |
 | Biofeedback (térmico y muscular) | Aprender a regular señales del cuerpo | A-B en metaanálisis clásicos |
 
-Los detalles de uso de cada uno están en el capítulo 48.
+Los detalles de uso de cada uno están en el capítulo 53.
 
 ## Prometedor: buenos indicios, falta confirmación
 
 **Estimulación del nervio vago a través de la oreja (taVNS).** Una rama del nervio vago inerva parte de la oreja. En un ensayo chino con 70 pacientes asignados a estimulación real o simulada durante 4 semanas, de los que 59 terminaron, el grupo con estimulación real redujo de forma significativa los días de migraña, la intensidad del dolor y el número de ataques. En un ensayo alemán en migraña crónica (Straube, 2015), con 46 pacientes, la estimulación a 1 Hz durante 4 horas al día redujo los días de cefalea más que la de 25 Hz. **Evidencia: C.** Los aparatos de consumo que se venden por internet no son necesariamente equivalentes a los usados en los estudios.
 
-**Luz verde.** En un estudio piloto con 29 pacientes, la exposición diaria a luz verde redujo los días de cefalea (capítulo 48). Estudio pequeño, abierto y sin aleatorizar. **Evidencia: D-C.**
+**Luz verde.** En un estudio piloto con 29 pacientes, la exposición diaria a luz verde redujo los días de cefalea (capítulo 53). Estudio pequeño, abierto y sin aleatorizar. **Evidencia: D-C.**
 
 **Acupuntura con láser.** Un ensayo piloto en migraña crónica encontró una reducción mayor de los días de migraña que con láser simulado. **Evidencia: C-D.**
 

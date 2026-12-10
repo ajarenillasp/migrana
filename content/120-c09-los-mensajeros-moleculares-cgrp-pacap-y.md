@@ -28,7 +28,7 @@ El CGRP es un péptido de 37 aminoácidos descubierto en 1982. Existen dos forma
 
 El **PACAP-38** pertenece a la misma familia que el VIP y el glucagón. Se expresa en el ganglio trigeminal, en los ganglios parasimpáticos (como el esfenopalatino) y en el hipotálamo. Su infusión provoca ataques de migraña en aproximadamente dos tercios de los pacientes, con una característica llamativa: produce una dilatación prolongada de las arterias y, a diferencia del VIP (que actúa sobre receptores parecidos), un efecto duradero. Sus receptores son **PAC1** (selectivo para PACAP) y **VPAC1 y VPAC2** (compartidos con el VIP).
 
-El PACAP actúa por una vía paralela e independiente del CGRP. Esto lo convierte en una diana atractiva para las personas que no responden a los fármacos anti-CGRP. Un anticuerpo contra el receptor PAC1 (AMG 301) fracasó en fase II, lo que sugirió que bloquear solo PAC1 no basta; en cambio, un anticuerpo dirigido contra el propio PACAP (bocunebart, Lu AG09222) ha mostrado resultados positivos en fase IIa (2024) y fase IIb (2026) en pacientes con fracaso previo de varios preventivos (capítulo 39).
+El PACAP actúa por una vía paralela e independiente del CGRP. Esto lo convierte en una diana atractiva para las personas que no responden a los fármacos anti-CGRP. Un anticuerpo contra el receptor PAC1 (AMG 301) fracasó en fase II, lo que sugirió que bloquear solo PAC1 no basta; en cambio, un anticuerpo dirigido contra el propio PACAP (bocunebart, Lu AG09222) ha mostrado resultados positivos en fase IIa (2024) y fase IIb (2026) en pacientes con fracaso previo de varios preventivos (capítulo 44).
 
 ## El óxido nítrico
 

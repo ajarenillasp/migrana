@@ -13,7 +13,7 @@
 9. **La regularidad** de sueño, comidas, cafeína y ejercicio es la medida de estilo de vida más eficaz y más barata. Las listas largas de alimentos prohibidos no están justificadas. El ejercicio regular, la relajación, el biofeedback, el yoga y el frío local tienen respaldo como complementos (Parte VII).
 10. **Los suplementos con evidencia son pocos** (magnesio, riboflavina y, con menos fuerza, coenzima Q10 y matricaria). «Natural» no significa seguro: la petasita y algunos productos de cúrcuma pueden dañar el hígado.
 11. **En las mujeres, las hormonas importan**: la caída de estrógenos desencadena ataques, la migraña con aura desaconseja los anticonceptivos con estrógenos y el embarazo exige ajustar el tratamiento.
-12. **Desconfía de los chismes**: piercings, pulseras, test de intolerancias y «detox» no tienen pruebas; antes de gastar dinero, busca ensayos y prueba con tu diario (capítulos 52 y 56).
+12. **Desconfía de los chismes**: piercings, pulseras, test de intolerancias y «detox» no tienen pruebas; antes de gastar dinero, busca ensayos y prueba con tu diario (capítulos 57 y 61).
 13. **El diario y una buena relación con el médico** son las herramientas más poderosas. La investigación avanza deprisa: quien hoy no responde a los tratamientos tiene motivos fundados para la esperanza.
 
 ::: {custom-style="Recuadro Alerta"}

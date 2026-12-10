@@ -2,7 +2,7 @@
 
 # Dispositivos y tecnología a fondo
 
-Los dispositivos de neuromodulación estimulan nervios o la corteza cerebral con impulsos eléctricos o magnéticos para modificar la transmisión del dolor (capítulo 26). Sus ventajas son la ausencia de efectos sistémicos e interacciones y que no cuentan para la cefalea por uso excesivo de medicación. Sus inconvenientes, el precio (en España no suelen estar financiados) y una evidencia de calidad moderada.
+Los dispositivos de neuromodulación estimulan nervios o la corteza cerebral con impulsos eléctricos o magnéticos para modificar la transmisión del dolor (capítulo 29). Sus ventajas son la ausencia de efectos sistémicos e interacciones y que no cuentan para la cefalea por uso excesivo de medicación. Sus inconvenientes, el precio (en España no suelen estar financiados) y una evidencia de calidad moderada.
 
 ## Fichas de los dispositivos
 

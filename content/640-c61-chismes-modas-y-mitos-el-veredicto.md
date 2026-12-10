@@ -2,7 +2,7 @@
 
 # Chismes, modas y mitos: el veredicto
 
-Cada año aparecen nuevas modas para la migraña, a menudo difundidas por redes sociales con testimonios entusiastas. El testimonio no basta: la migraña fluctúa de forma natural y el efecto placebo es grande (capítulo 52). Esta tabla da un veredicto según la evidencia disponible.
+Cada año aparecen nuevas modas para la migraña, a menudo difundidas por redes sociales con testimonios entusiastas. El testimonio no basta: la migraña fluctúa de forma natural y el efecto placebo es grande (capítulo 57). Esta tabla da un veredicto según la evidencia disponible.
 
 | Moda o remedio | Qué promete | Qué dice la evidencia | Veredicto |
 |---|---|---|---|
@@ -33,5 +33,5 @@ Cada año aparecen nuevas modas para la migraña, a menudo difundidas por redes 
 :::
 
 ::: {custom-style="Recuadro Practico"}
-**En la práctica. Antes de gastar dinero,** pregúntate: ¿hay al menos un ensayo con grupo control publicado en una revista médica? ¿Qué gano y qué arriesgo? ¿Cuánto cuesta al mes? ¿Puedo probarlo con mi diario durante 8-12 semanas y retirarlo si no funciona (capítulo 52)? Y comenta con tu médico cualquier producto que vayas a tomar.
+**En la práctica. Antes de gastar dinero,** pregúntate: ¿hay al menos un ensayo con grupo control publicado en una revista médica? ¿Qué gano y qué arriesgo? ¿Cuánto cuesta al mes? ¿Puedo probarlo con mi diario durante 8-12 semanas y retirarlo si no funciona (capítulo 57)? Y comenta con tu médico cualquier producto que vayas a tomar.
 :::

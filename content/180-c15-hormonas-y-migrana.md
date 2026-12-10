@@ -17,11 +17,11 @@ Los estrógenos modulan múltiples componentes del sistema: la síntesis y la li
 ## Consecuencias clínicas
 
 - **Migraña menstrual**: los ataques perimenstruales suelen ser más largos, más intensos, con más recurrencias y algo menos sensibles al tratamiento que los de otros momentos del ciclo.
-- **Anticonceptivos combinados**: pueden empeorar, mejorar o no cambiar la migraña. En la migraña **con aura** están desaconsejados por el aumento del riesgo de ictus (capítulo 30).
+- **Anticonceptivos combinados**: pueden empeorar, mejorar o no cambiar la migraña. En la migraña **con aura** están desaconsejados por el aumento del riesgo de ictus (capítulo 33).
 - **Embarazo**: la mayoría de las mujeres con migraña sin aura mejora a partir del segundo trimestre, con niveles de estrógenos altos y estables.
 - **Perimenopausia**: las oscilaciones erráticas pueden empeorar la migraña; tras la menopausia natural, una mayoría mejora.
 
-Todos estos aspectos se desarrollan en el capítulo 30.
+Todos estos aspectos se desarrollan en el capítulo 33.
 
 ## ¿Y en los hombres?
 

@@ -4,7 +4,7 @@
 
 El cerebro migrañoso tolera mal los cambios. La medida no farmacológica con más sentido es la **regularidad**: horarios estables de sueño, comidas, cafeína y actividad. Las migrañas del lunes o del primer día de vacaciones ilustran lo que ocurre cuando la rutina se rompe.
 
-![Figura 35.1. La pirámide del estilo de vida antimigraña: la base (sueño regular, hidratación, alimentación y ejercicio) tiene más impacto que la cúspide (suplementos).](img/image30.png){width=13cm}
+![Figura 38.1. La pirámide del estilo de vida antimigraña: la base (sueño regular, hidratación, alimentación y ejercicio) tiene más impacto que la cúspide (suplementos).](img/image30.png){width=13cm}
 
 En inglés, los pilares se resumen con la regla **SEEDS** (*Sleep, Exercise, Eat, Diary, Stress*; Robblee y Starling, 2019):
 

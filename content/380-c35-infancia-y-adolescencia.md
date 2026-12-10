@@ -6,7 +6,7 @@
 
 La migraña afecta a alrededor del **7-8 % de los niños y adolescentes** (metaanálisis de Wöber-Bingöl, 2013), y su frecuencia aumenta con la edad. Antes de la pubertad es igual o algo más frecuente en niños; después predomina en las chicas. Es una causa frecuente de absentismo escolar y suele infradiagnosticarse porque se presenta de forma diferente a la del adulto.
 
-![Figura 32.1. Migraña en niños y adolescentes. Nota: el ensayo CHAMP (2017) mostró que la amitriptilina y el topiramato no eran más eficaces que el placebo en este grupo de edad, por lo que la prevención farmacológica no debe considerarse de rutina; véase el texto.](img/image21.png){width=13cm}
+![Figura 35.1. Migraña en niños y adolescentes. Nota: el ensayo CHAMP (2017) mostró que la amitriptilina y el topiramato no eran más eficaces que el placebo en este grupo de edad, por lo que la prevención farmacológica no debe considerarse de rutina; véase el texto.](img/image21.png){width=13cm}
 
 ## Cómo es en los niños
 

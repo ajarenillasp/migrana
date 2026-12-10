@@ -5,14 +5,14 @@ declare(strict_types=1);
 const VISUALS = [
     'fases'           => ['Las cuatro fases del ataque', 'Qué ocurre antes, durante y después del dolor, y qué hacer en cada momento.', 'clock', '#7B5EA7', [4, 6]],
     'mecanismo'       => ['Qué pasa en el cerebro', 'Del hipotálamo al dolor en siete pasos, y dónde actúa cada tratamiento.', 'brain', '#3E6FA8', [6, 7, 8, 9, 14]],
-    'desencadenantes' => ['Mapa de desencadenantes', 'Qué factores están demostrados y cuáles son mito. Marca los tuyos.', 'traffic', '#C98A1E', [17, 41]],
-    'tratamiento'     => ['Tratamientos de un vistazo', 'La escalera del ataque, los preventivos comparados y lo que se hace en urgencias.', 'pill', '#C4553D', [22, 23, 24, 25]],
-    'acupresion'      => ['Mapa de puntos de presión', 'Dónde presionar, cómo y con qué evidencia. Toca cada punto.', 'hand', '#7B5EA7', [44]],
-    'complementos'    => ['Complementos comparados', 'Dosis estudiada, evidencia, cuánto tardan y con qué tener cuidado.', 'leaf', '#3C8D5A', [29, 45]],
-    'dispositivos'    => ['Dispositivos y tecnología', 'Dónde se colocan, para qué sirven y qué evidencia tienen.', 'waves', '#2F7F86', [26, 48, 55]],
-    'alarma'          => ['Señales de alarma', 'Cuándo un dolor de cabeza no es una migraña más.', 'alert', '#C4553D', [18, 25]],
-    'cifras'          => ['La migraña en cifras', 'Cuántas personas la tienen y cuánto pesa en la vida diaria.', 'users', '#3E6FA8', [2, 38]],
-    'diario'          => ['Mi diario de migraña', 'Anota tus días, cuenta la medicación y detecta el riesgo de uso excesivo. Se guarda solo en tu navegador.', 'calendar', '#2F7F86', [36]],
+    'desencadenantes' => ['Mapa de desencadenantes', 'Qué factores están demostrados y cuáles son mito. Marca los tuyos.', 'traffic', '#C98A1E', [17, 46]],
+    'tratamiento'     => ['Tratamientos de un vistazo', 'La escalera del ataque, los preventivos comparados y lo que se hace en urgencias.', 'pill', '#C4553D', [24, 25, 26, 27, 28]],
+    'acupresion'      => ['Mapa de puntos de presión', 'Dónde presionar, cómo y con qué evidencia. Toca cada punto.', 'hand', '#7B5EA7', [49]],
+    'complementos'    => ['Complementos comparados', 'Dosis estudiada, evidencia, cuánto tardan y con qué tener cuidado.', 'leaf', '#3C8D5A', [32, 50]],
+    'dispositivos'    => ['Dispositivos y tecnología', 'Dónde se colocan, para qué sirven y qué evidencia tienen.', 'waves', '#2F7F86', [29, 53, 60]],
+    'alarma'          => ['Señales de alarma', 'Cuándo un dolor de cabeza no es una migraña más.', 'alert', '#C4553D', [18, 28]],
+    'cifras'          => ['La migraña en cifras', 'Cuántas personas la tienen y cuánto pesa en la vida diaria.', 'users', '#3E6FA8', [2, 42]],
+    'diario'          => ['Mi diario de migraña', 'Anota tus días, cuenta la medicación y detecta el riesgo de uso excesivo. Se guarda solo en tu navegador.', 'calendar', '#2F7F86', [39]],
 ];
 
 function visual_for_chapter(int $n): array {

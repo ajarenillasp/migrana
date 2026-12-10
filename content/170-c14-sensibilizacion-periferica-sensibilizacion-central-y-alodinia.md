@@ -22,7 +22,7 @@ En su estudio de 2004, Burstein observó que los triptanes eran mucho más efica
 Los ataques frecuentes y mal controlados, el uso excesivo de analgésicos, el mal sueño y la depresión facilitan una sensibilización que tiende a mantenerse entre ataques, con lo que el umbral baja y los ataques se hacen más frecuentes. Este es uno de los mecanismos propuestos de la cronificación. Las estrategias para romperlo son:
 
 - Tratar los ataques **pronto** y con un fármaco **eficaz**.
-- Iniciar **tratamiento preventivo** cuando la frecuencia lo justifica (capítulo 24).
+- Iniciar **tratamiento preventivo** cuando la frecuencia lo justifica (capítulo 26).
 - Evitar el **uso excesivo de medicación** (capítulo 21).
 - Cuidar el **sueño** y tratar la **ansiedad y la depresión**.
 - **Ejercicio aeróbico regular** y técnicas de regulación (relajación, biofeedback, terapia cognitivo-conductual), que actúan sobre las vías descendentes de control del dolor.

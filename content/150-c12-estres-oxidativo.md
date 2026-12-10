@@ -24,4 +24,4 @@ Que el estrés oxidativo esté aumentado no significa que los antioxidantes en p
 | Curcumina | Ensayos pequeños, sobre todo combinada con omega-3, de calidad limitada | C-D |
 | Resveratrol, quercetina | Sin ensayos sólidos en migraña | D |
 
-La edición anterior asignaba a varios de estos compuestos una evidencia «moderada» o «moderada-alta» que no se corresponde con los estudios publicados. El capítulo 29 detalla dosis, precauciones e interacciones.
+La edición anterior asignaba a varios de estos compuestos una evidencia «moderada» o «moderada-alta» que no se corresponde con los estudios publicados. El capítulo 32 detalla dosis, precauciones e interacciones.

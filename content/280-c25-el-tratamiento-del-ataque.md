@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-09 -->
+<!-- revisado: 2026-12-10 -->
 
 # El tratamiento del ataque
 
@@ -83,3 +83,23 @@ La **metoclopramida** (10 mg) y la **domperidona** (10 mg) alivian las náuseas,
 ::: {custom-style="Recuadro Practico"}
 **En la práctica. Un plan para cada ataque.** Con tu médico, deja por escrito: (1) qué tomar al inicio de un ataque típico, (2) qué tomar si a las dos horas no ha mejorado, (3) qué hacer si vomitas, (4) cuántos días al mes como máximo puedes usar cada fármaco y (5) cuándo acudir a urgencias. Si con tu tratamiento actual no quedas sin dolor o con un dolor leve que te permita funcionar a las dos horas en la mayoría de los ataques, coméntalo: casi siempre hay margen de mejora.
 :::
+
+## Qué tomar según la situación
+
+Cada persona debe tener su plan, pero hay situaciones que se repiten y en las que la elección habitual es parecida:
+
+| Situación | Elección habitual | Por qué |
+|---|---|---|
+| Ataque leve o moderado que suele responder | AINE (ibuprofeno, naproxeno, dexketoprofeno) ± antiemético | Eficaz, barato y con menos riesgo de cronificar que los triptanes si se limitan los días |
+| Ataque moderado o intenso | Triptán oral, mejor combinado con un AINE | La combinación da más alivio sostenido y menos recaídas |
+| Te despiertas con la migraña ya instaurada | Sumatriptán subcutáneo o triptán nasal + antiemético | El dolor está en su máximo y el estómago, parado |
+| Náuseas intensas o vómitos tempranos | Vía nasal, subcutánea o rectal; metoclopramida o domperidona | La vía oral no llega a absorberse |
+| Ataques largos o que vuelven (recurrencia) | Naproxeno + triptán, o un triptán de acción larga (naratriptán, frovatriptán) | Mantienen el efecto más horas |
+| Migraña menstrual | Naproxeno + triptán; miniprofilaxis si es predecible (capítulo 33) | Los ataques menstruales son más largos y resistentes |
+| Riesgo cardiovascular o triptanes contraindicados | Gepante (rimegepant, atogepant) o lasmiditán; AINE si no hay contraindicación | No estrechan los vasos |
+| Embarazo | Paracetamol ± metoclopramida; sumatriptán si es necesario y lo indica el médico | Los más estudiados en el embarazo (capítulo 34) |
+| Los triptanes funcionan pero dan efectos adversos molestos | Cambiar de triptán, bajar la dosis o pasar a un gepante | La tolerancia varía mucho entre triptanes |
+
+## Cómo saber si tu tratamiento funciona
+
+Los ensayos clínicos usan un criterio exigente: estar **sin dolor a las 2 horas** y seguir sin dolor a las 24 horas sin otra medicación. En la vida real, un tratamiento del ataque se considera bueno si en la mayoría de los ataques consigues, a las 2 horas, volver a tus actividades. Si no lo consigues en al menos la mitad de los ataques, el plan necesita cambios: otro fármaco, otra dosis, otra vía, una combinación o tomarlo antes. El capítulo 27 explica los detalles prácticos para tomar bien la medicación.

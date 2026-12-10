@@ -6,7 +6,7 @@
 
 El diario convierte impresiones en datos. Sirve para confirmar el diagnóstico (por ejemplo, de migraña menstrual), contar los días con dolor y con medicación (y detectar a tiempo el uso excesivo), medir objetivamente si un tratamiento funciona, identificar desencadenantes reales y síntomas del pródromo, y llevar información precisa a la consulta. Lo ideal es empezar **al menos dos o tres meses antes** de una consulta especializada o de un cambio de tratamiento.
 
-![Figura 36.1. Guía para llevar un diario de migraña. La consistencia importa más que el detalle: anotar cada día si hubo o no cefalea ya es muy valioso.](img/image33.png){width=14cm}
+![Figura 39.1. Guía para llevar un diario de migraña. La consistencia importa más que el detalle: anotar cada día si hubo o no cefalea ya es muy valioso.](img/image33.png){width=14cm}
 
 ## Qué anotar
 

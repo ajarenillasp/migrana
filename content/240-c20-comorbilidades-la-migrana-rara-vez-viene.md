@@ -32,7 +32,7 @@ Una **comorbilidad** es una enfermedad que aparece junto a otra con más frecuen
 ## Otras comorbilidades
 
 - **Epilepsia**: la migraña es más frecuente en personas con epilepsia y viceversa; comparten mecanismos de hiperexcitabilidad y algunos fármacos (topiramato, valproato).
-- **Trastornos del sueño**: insomnio, síndrome de piernas inquietas, bruxismo y apnea obstructiva (capítulo 34).
+- **Trastornos del sueño**: insomnio, síndrome de piernas inquietas, bruxismo y apnea obstructiva (capítulo 37).
 - **Fibromialgia y otros síndromes de dolor crónico** (dolor lumbar, dolor cervical, trastornos temporomandibulares), especialmente en la migraña crónica.
 - **Síndrome del intestino irritable** y otros trastornos digestivos funcionales.
 - **Asma y alergias.**

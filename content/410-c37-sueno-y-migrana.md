@@ -6,7 +6,7 @@
 
 El sueño y la migraña comparten estructuras cerebrales —el hipotálamo, el tronco encefálico, el tálamo— y neurotransmisores como la serotonina, la orexina y la adenosina. Dormir poco, dormir demasiado o cambiar de horario puede desencadenar ataques, y los ataques fragmentan el sueño. El insomnio es dos o tres veces más frecuente en las personas con migraña y, cuando es crónico, se asocia a mayor frecuencia de ataques y a cronificación.
 
-![Figura 34.1. Sueño y migraña. Los mecanismos que propone la figura (aclaramiento glinfático, adenosina) son hipótesis plausibles con apoyo experimental, no hechos demostrados en la migraña humana.](img/image26.png){width=15cm}
+![Figura 37.1. Sueño y migraña. Los mecanismos que propone la figura (aclaramiento glinfático, adenosina) son hipótesis plausibles con apoyo experimental, no hechos demostrados en la migraña humana.](img/image26.png){width=15cm}
 
 ## Qué se sabe
 

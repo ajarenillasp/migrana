@@ -8,7 +8,7 @@
 - Vómitos repetidos que impiden tomar la medicación o beber.
 - Cualquiera de las señales de alarma del capítulo 18: cefalea en trueno, fiebre con rigidez de nuca, déficit neurológico nuevo, aura de más de una hora, primera cefalea intensa después de los 50 años, cefalea tras un traumatismo, embarazo o posparto.
 
-![Figura 25.1. Protocolo de actuación ante un ataque de migraña, para el paciente y en urgencias. El hielo y la hidratación son medidas de confort; la clave es la medicación temprana.](img/image28.png){width=13cm}
+![Figura 28.1. Protocolo de actuación ante un ataque de migraña, para el paciente y en urgencias. El hielo y la hidratación son medidas de confort; la clave es la medicación temprana.](img/image28.png){width=13cm}
 
 ## Qué se hace en el hospital
 
